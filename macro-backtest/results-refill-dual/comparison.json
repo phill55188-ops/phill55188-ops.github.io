@@ -1,0 +1,2088 @@
+{
+  "execution_status": "EXECUTED",
+  "study_type": "MODELED_MECHANICS_COMPARISON",
+  "full_policy_historical_acceptance": false,
+  "old_core_sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35",
+  "inputs": [
+    {
+      "path": "macro-backtest/refill_dual/data/README.md",
+      "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+      "size_bytes": 4447,
+      "role": "provenance"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+      "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+      "size_bytes": 612423,
+      "role": "daily_prices"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/earnings.csv",
+      "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+      "size_bytes": 5126,
+      "role": "reported_earnings_reference"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/provenance.json",
+      "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+      "size_bytes": 13078,
+      "role": "provenance"
+    },
+    {
+      "path": "macro-backtest/refill_dual/current22.json",
+      "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+      "size_bytes": 664,
+      "role": "targets"
+    }
+  ],
+  "code_identity": {
+    "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+    "files": [
+      {
+        "path": "macro-backtest/backtest.py",
+        "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+      },
+      {
+        "path": "macro-backtest/performance_metrics.py",
+        "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+      },
+      {
+        "path": "macro-backtest/refill_dual/__init__.py",
+        "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+      },
+      {
+        "path": "macro-backtest/refill_dual/charts.py",
+        "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+      },
+      {
+        "path": "macro-backtest/refill_dual/engine.py",
+        "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+      },
+      {
+        "path": "macro-backtest/refill_dual/policy.py",
+        "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+      },
+      {
+        "path": "macro-backtest/refill_dual/runner.py",
+        "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+      }
+    ]
+  },
+  "config": {
+    "requested_start": "2024-01-01",
+    "as_of": "2026-11-30T18:00:00Z",
+    "initial": 500.0,
+    "monthly": 200.0,
+    "fee": 0.0005,
+    "drift": 0.1,
+    "cash_target": 0.01,
+    "broker_minimum": 1.0,
+    "quantity_step": 0.0,
+    "prominence": 0.01,
+    "source_aging": "RETAIN_FRESH_UNTIL_SPENT",
+    "reserve_authorizations": {},
+    "test_type": "COMMON_WINDOW_ARCHITECTURE",
+    "bias_classification": "RETROSPECTIVE_SELECTION_SURVIVORSHIP",
+    "price_convention": "Provider forward-adjusted daily closes; distributions not separately credited.",
+    "execution_convention": "Monthly adjusted close; new chart signal from preceding completed session; no authenticated bid/ask claim.",
+    "chart_strength_model": "50 for any qualifying route; optional trend/cross bonuses assessed separately.",
+    "nonchart_model": "All seats assumed financially/strategically eligible, acceptable valuation (50), flat/mixed revisions (50), equal risk; old matched arm uses no reported earnings data.",
+    "missing_evidence_policy": "Strict mode withholds all unsupported decisions; neutral assumptions are allowed only in explicitly modeled research.",
+    "observation_dates": {
+      "2024-10-31": "2024-10-31",
+      "2024-11-30": "2024-11-29",
+      "2024-12-31": "2024-12-31",
+      "2025-01-31": "2025-01-31",
+      "2025-02-28": "2025-02-28",
+      "2025-03-31": "2025-03-31",
+      "2025-04-30": "2025-04-30",
+      "2025-05-31": "2025-05-30",
+      "2025-06-30": "2025-06-30",
+      "2025-07-31": "2025-07-31",
+      "2025-08-31": "2025-08-29",
+      "2025-09-30": "2025-09-30",
+      "2025-10-31": "2025-10-31",
+      "2025-11-30": "2025-11-28",
+      "2025-12-31": "2025-12-31",
+      "2026-01-31": "2026-01-30",
+      "2026-02-28": "2026-02-27",
+      "2026-03-31": "2026-03-31",
+      "2026-04-30": "2026-04-30",
+      "2026-05-31": "2026-05-29",
+      "2026-06-30": "2026-06-30",
+      "2026-07-31": "2026-07-31",
+      "2026-08-31": "2026-08-31",
+      "2026-09-30": "2026-09-30",
+      "2026-10-31": "2026-10-30"
+    },
+    "month_label_start": "2024-10-31",
+    "month_label_end": "2026-10-31",
+    "actual_start": "2024-10-31",
+    "actual_end": "2026-10-30"
+  },
+  "scenarios": [
+    {
+      "engine": "LEGACY_ENGINE_PROXY_50_30_20",
+      "performance": {
+        "metric_convention": "unitized_fee_inclusive_twr_v1",
+        "metrics": {
+          "ann_return": 0.8226439740798259,
+          "ann_vol": 0.3410513831664152,
+          "sharpe": 1.9569285135436705,
+          "sortino": 4.915361788163568,
+          "max_drawdown": -0.11963149962833564,
+          "worst_month": -0.10585679074921561,
+          "ending_value": 10082.256106795523,
+          "months": 24,
+          "undefined_reasons": {}
+        },
+        "initial_fee_return": -0.0004949999999995791,
+        "total_return": 2.3138515083043245,
+        "monthly_returns": [
+          {
+            "month_end": "2024-11-30",
+            "return": 0.1814446928608735
+          },
+          {
+            "month_end": "2024-12-31",
+            "return": -0.03646917749187495
+          },
+          {
+            "month_end": "2025-01-31",
+            "return": 0.07613073073201426
+          },
+          {
+            "month_end": "2025-02-28",
+            "return": -0.016658437204817522
+          },
+          {
+            "month_end": "2025-03-31",
+            "return": -0.09198769292867792
+          },
+          {
+            "month_end": "2025-04-30",
+            "return": 0.043885755444368346
+          },
+          {
+            "month_end": "2025-05-31",
+            "return": 0.16010473700349204
+          },
+          {
+            "month_end": "2025-06-30",
+            "return": 0.18666173063987967
+          },
+          {
+            "month_end": "2025-07-31",
+            "return": 0.1027560367369531
+          },
+          {
+            "month_end": "2025-08-31",
+            "return": 0.034294423897424986
+          },
+          {
+            "month_end": "2025-09-30",
+            "return": 0.16942769353526232
+          },
+          {
+            "month_end": "2025-10-31",
+            "return": 0.11519673174251266
+          },
+          {
+            "month_end": "2025-11-30",
+            "return": -0.04179946917039068
+          },
+          {
+            "month_end": "2025-12-31",
+            "return": 0.022350093665197468
+          },
+          {
+            "month_end": "2026-01-31",
+            "return": 0.07870363869722063
+          },
+          {
+            "month_end": "2026-02-28",
+            "return": 0.04307957483287672
+          },
+          {
+            "month_end": "2026-03-31",
+            "return": -0.025203194466815182
+          },
+          {
+            "month_end": "2026-04-30",
+            "return": 0.2283153921883887
+          },
+          {
+            "month_end": "2026-05-31",
+            "return": 0.1694207396386136
+          },
+          {
+            "month_end": "2026-06-30",
+            "return": -0.015405483972374068
+          },
+          {
+            "month_end": "2026-07-31",
+            "return": -0.10585679074921561
+          },
+          {
+            "month_end": "2026-08-31",
+            "return": 0.13267020893276515
+          },
+          {
+            "month_end": "2026-09-30",
+            "return": 0.027323655093043797
+          },
+          {
+            "month_end": "2026-10-31",
+            "return": -0.1035592370529893
+          }
+        ],
+        "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+        "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+        "inception_date": "2024-10-31",
+        "final_observation_date": "2026-10-30",
+        "elapsed_days": 729,
+        "first_period_partial": false
+      },
+      "raw_engine_performance": {
+        "metric_convention": "unitized_fee_inclusive_twr_v1",
+        "metrics": {
+          "ann_return": 0.8211458070850093,
+          "ann_vol": 0.3410513831664152,
+          "sharpe": 1.9569285135436705,
+          "sortino": 4.915361788163568,
+          "max_drawdown": -0.11963149962833564,
+          "worst_month": -0.10585679074921561,
+          "ending_value": 10082.256106795523,
+          "months": 24,
+          "undefined_reasons": {}
+        },
+        "initial_fee_return": -0.0004949999999995791,
+        "total_return": 2.3138515083043245,
+        "monthly_returns": [
+          {
+            "month_end": "2024-11-30",
+            "return": 0.1814446928608735
+          },
+          {
+            "month_end": "2024-12-31",
+            "return": -0.03646917749187495
+          },
+          {
+            "month_end": "2025-01-31",
+            "return": 0.07613073073201426
+          },
+          {
+            "month_end": "2025-02-28",
+            "return": -0.016658437204817522
+          },
+          {
+            "month_end": "2025-03-31",
+            "return": -0.09198769292867792
+          },
+          {
+            "month_end": "2025-04-30",
+            "return": 0.043885755444368346
+          },
+          {
+            "month_end": "2025-05-31",
+            "return": 0.16010473700349204
+          },
+          {
+            "month_end": "2025-06-30",
+            "return": 0.18666173063987967
+          },
+          {
+            "month_end": "2025-07-31",
+            "return": 0.1027560367369531
+          },
+          {
+            "month_end": "2025-08-31",
+            "return": 0.034294423897424986
+          },
+          {
+            "month_end": "2025-09-30",
+            "return": 0.16942769353526232
+          },
+          {
+            "month_end": "2025-10-31",
+            "return": 0.11519673174251266
+          },
+          {
+            "month_end": "2025-11-30",
+            "return": -0.04179946917039068
+          },
+          {
+            "month_end": "2025-12-31",
+            "return": 0.022350093665197468
+          },
+          {
+            "month_end": "2026-01-31",
+            "return": 0.07870363869722063
+          },
+          {
+            "month_end": "2026-02-28",
+            "return": 0.04307957483287672
+          },
+          {
+            "month_end": "2026-03-31",
+            "return": -0.025203194466815182
+          },
+          {
+            "month_end": "2026-04-30",
+            "return": 0.2283153921883887
+          },
+          {
+            "month_end": "2026-05-31",
+            "return": 0.1694207396386136
+          },
+          {
+            "month_end": "2026-06-30",
+            "return": -0.015405483972374068
+          },
+          {
+            "month_end": "2026-07-31",
+            "return": -0.10585679074921561
+          },
+          {
+            "month_end": "2026-08-31",
+            "return": 0.13267020893276515
+          },
+          {
+            "month_end": "2026-09-30",
+            "return": 0.027323655093043797
+          },
+          {
+            "month_end": "2026-10-31",
+            "return": -0.1035592370529893
+          }
+        ],
+        "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+        "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+        "inception_date": "2024-10-31",
+        "final_observation_date": "2026-10-31",
+        "elapsed_days": 730,
+        "first_period_partial": false
+      },
+      "performance_adapter": "ACTUAL_SESSION_ANNUALIZATION_V1",
+      "trade_count": 457,
+      "logged_trade_count": 435,
+      "initialization_buy_count": 22,
+      "trade_count_note": "Includes original target initialization; preserved core trade CSV begins after initialization.",
+      "contributions_total": 5300.0,
+      "interpretation": "PRESERVED_ENGINE_REFERENCE",
+      "scenario_id": "OLD_RETAINED_FINANCIAL_INPUTS",
+      "config": {
+        "requested_start": "2024-01-01",
+        "as_of": "2026-11-30T18:00:00Z",
+        "initial": 500.0,
+        "monthly": 200.0,
+        "fee": 0.0005,
+        "drift": 0.1,
+        "cash_target": 0.01,
+        "broker_minimum": 0.0,
+        "quantity_step": 0.0,
+        "prominence": 0.01,
+        "source_aging": "RETAIN_FRESH_UNTIL_SPENT",
+        "reserve_authorizations": {},
+        "test_type": "COMMON_WINDOW_ARCHITECTURE",
+        "bias_classification": "RETROSPECTIVE_SELECTION_SURVIVORSHIP",
+        "price_convention": "Provider forward-adjusted daily closes; distributions not separately credited.",
+        "execution_convention": "Monthly adjusted close; new chart signal from preceding completed session; no authenticated bid/ask claim.",
+        "chart_strength_model": "50 for any qualifying route; optional trend/cross bonuses assessed separately.",
+        "nonchart_model": "All seats assumed financially/strategically eligible, acceptable valuation (50), flat/mixed revisions (50), equal risk; old matched arm uses no reported earnings data.",
+        "missing_evidence_policy": "Strict mode withholds all unsupported decisions; neutral assumptions are allowed only in explicitly modeled research.",
+        "observation_dates": {
+          "2024-10-31": "2024-10-31",
+          "2024-11-30": "2024-11-29",
+          "2024-12-31": "2024-12-31",
+          "2025-01-31": "2025-01-31",
+          "2025-02-28": "2025-02-28",
+          "2025-03-31": "2025-03-31",
+          "2025-04-30": "2025-04-30",
+          "2025-05-31": "2025-05-30",
+          "2025-06-30": "2025-06-30",
+          "2025-07-31": "2025-07-31",
+          "2025-08-31": "2025-08-29",
+          "2025-09-30": "2025-09-30",
+          "2025-10-31": "2025-10-31",
+          "2025-11-30": "2025-11-28",
+          "2025-12-31": "2025-12-31",
+          "2026-01-31": "2026-01-30",
+          "2026-02-28": "2026-02-27",
+          "2026-03-31": "2026-03-31",
+          "2026-04-30": "2026-04-30",
+          "2026-05-31": "2026-05-29",
+          "2026-06-30": "2026-06-30",
+          "2026-07-31": "2026-07-31",
+          "2026-08-31": "2026-08-31",
+          "2026-09-30": "2026-09-30",
+          "2026-10-31": "2026-10-30"
+        },
+        "month_label_start": "2024-10-31",
+        "month_label_end": "2026-10-31",
+        "actual_start": "2024-10-31",
+        "actual_end": "2026-10-30",
+        "engine_policy": "LEGACY_ENGINE_PROXY_50_30_20",
+        "financial_input_mode": "RETAINED_REPORTED_QUARTERS_WITH_UNVERIFIED_PUBLICATION_DATES",
+        "initialization": "Automatic original target allocation",
+        "rounding": "Preserved original continuous fractional arithmetic"
+      },
+      "targets": {
+        "TPYP": 0.07,
+        "SGOV": 0.08,
+        "GLD": 0.03,
+        "ADBE": 0.02,
+        "SNPS": 0.02,
+        "TSM": 0.02,
+        "MP": 0.038587521663778164,
+        "FCX": 0.038587521663778164,
+        "LEU": 0.038587521663778164,
+        "VRT": 0.038587521663778164,
+        "BE": 0.038587521663778164,
+        "GEV": 0.038587521663778164,
+        "NVDA": 0.057881282495667256,
+        "QCOM": 0.057881282495667256,
+        "MU": 0.09488734835355288,
+        "LITE": 0.038587521663778164,
+        "MRVL": 0.038587521663778164,
+        "ORCL": 0.038587521663778164,
+        "NBIS": 0.038587521663778164,
+        "NET": 0.038587521663778164,
+        "PLTR": 0.09488734835355288,
+        "FN": 0.02
+      },
+      "inputs": [
+        {
+          "path": "macro-backtest/refill_dual/data/README.md",
+          "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+          "size_bytes": 4447,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+          "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+          "size_bytes": 612423,
+          "role": "daily_prices"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/earnings.csv",
+          "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+          "size_bytes": 5126,
+          "role": "reported_earnings_reference"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/provenance.json",
+          "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+          "size_bytes": 13078,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/current22.json",
+          "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+          "size_bytes": 664,
+          "role": "targets"
+        }
+      ],
+      "code_identity": {
+        "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+        "files": [
+          {
+            "path": "macro-backtest/backtest.py",
+            "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+          },
+          {
+            "path": "macro-backtest/performance_metrics.py",
+            "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+          },
+          {
+            "path": "macro-backtest/refill_dual/__init__.py",
+            "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+          },
+          {
+            "path": "macro-backtest/refill_dual/charts.py",
+            "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+          },
+          {
+            "path": "macro-backtest/refill_dual/engine.py",
+            "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+          },
+          {
+            "path": "macro-backtest/refill_dual/policy.py",
+            "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+          },
+          {
+            "path": "macro-backtest/refill_dual/runner.py",
+            "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+          }
+        ]
+      },
+      "execution_status": "EXECUTED",
+      "acceptance_status": "MODELED_MECHANICS",
+      "faithful_policy_acceptance": false,
+      "executed_at_utc": "2026-11-30T19:01:51.890682+00:00",
+      "result_path": "OLD_RETAINED_FINANCIAL_INPUTS/result.json"
+    },
+    {
+      "engine": "LEGACY_ENGINE_PROXY_50_30_20",
+      "performance": {
+        "metric_convention": "unitized_fee_inclusive_twr_v1",
+        "metrics": {
+          "ann_return": 0.8247865823341671,
+          "ann_vol": 0.3419753429897332,
+          "sharpe": 1.9561196424484029,
+          "sortino": 4.877587406169859,
+          "max_drawdown": -0.12097639611948874,
+          "worst_month": -0.10710405261753919,
+          "ending_value": 10101.64113900408,
+          "months": 24,
+          "undefined_reasons": {}
+        },
+        "initial_fee_return": -0.0004949999999995791,
+        "total_return": 2.321631254368676,
+        "monthly_returns": [
+          {
+            "month_end": "2024-11-30",
+            "return": 0.1814446928608735
+          },
+          {
+            "month_end": "2024-12-31",
+            "return": -0.03646917749187495
+          },
+          {
+            "month_end": "2025-01-31",
+            "return": 0.07613073073201426
+          },
+          {
+            "month_end": "2025-02-28",
+            "return": -0.016658437204817522
+          },
+          {
+            "month_end": "2025-03-31",
+            "return": -0.09198769292867792
+          },
+          {
+            "month_end": "2025-04-30",
+            "return": 0.043885755444368346
+          },
+          {
+            "month_end": "2025-05-31",
+            "return": 0.16010473700349204
+          },
+          {
+            "month_end": "2025-06-30",
+            "return": 0.18666173063987967
+          },
+          {
+            "month_end": "2025-07-31",
+            "return": 0.1027560367369531
+          },
+          {
+            "month_end": "2025-08-31",
+            "return": 0.034294423897424986
+          },
+          {
+            "month_end": "2025-09-30",
+            "return": 0.1694276935271395
+          },
+          {
+            "month_end": "2025-10-31",
+            "return": 0.11435665991385369
+          },
+          {
+            "month_end": "2025-11-30",
+            "return": -0.041234426629504606
+          },
+          {
+            "month_end": "2025-12-31",
+            "return": 0.02255360415479113
+          },
+          {
+            "month_end": "2026-01-31",
+            "return": 0.07932821949355828
+          },
+          {
+            "month_end": "2026-02-28",
+            "return": 0.043875252712441526
+          },
+          {
+            "month_end": "2026-03-31",
+            "return": -0.024893403906170675
+          },
+          {
+            "month_end": "2026-04-30",
+            "return": 0.22861115596042603
+          },
+          {
+            "month_end": "2026-05-31",
+            "return": 0.1707599357513876
+          },
+          {
+            "month_end": "2026-06-30",
+            "return": -0.015536349495836044
+          },
+          {
+            "month_end": "2026-07-31",
+            "return": -0.10710405261753919
+          },
+          {
+            "month_end": "2026-08-31",
+            "return": 0.1351630115896736
+          },
+          {
+            "month_end": "2026-09-30",
+            "return": 0.02664136738562628
+          },
+          {
+            "month_end": "2026-10-31",
+            "return": -0.1042220962189887
+          }
+        ],
+        "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+        "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+        "inception_date": "2024-10-31",
+        "final_observation_date": "2026-10-30",
+        "elapsed_days": 729,
+        "first_period_partial": false
+      },
+      "raw_engine_performance": {
+        "metric_convention": "unitized_fee_inclusive_twr_v1",
+        "metrics": {
+          "ann_return": 0.8232837197819034,
+          "ann_vol": 0.3419753429897332,
+          "sharpe": 1.9561196424484029,
+          "sortino": 4.877587406169859,
+          "max_drawdown": -0.12097639611948874,
+          "worst_month": -0.10710405261753919,
+          "ending_value": 10101.64113900408,
+          "months": 24,
+          "undefined_reasons": {}
+        },
+        "initial_fee_return": -0.0004949999999995791,
+        "total_return": 2.321631254368676,
+        "monthly_returns": [
+          {
+            "month_end": "2024-11-30",
+            "return": 0.1814446928608735
+          },
+          {
+            "month_end": "2024-12-31",
+            "return": -0.03646917749187495
+          },
+          {
+            "month_end": "2025-01-31",
+            "return": 0.07613073073201426
+          },
+          {
+            "month_end": "2025-02-28",
+            "return": -0.016658437204817522
+          },
+          {
+            "month_end": "2025-03-31",
+            "return": -0.09198769292867792
+          },
+          {
+            "month_end": "2025-04-30",
+            "return": 0.043885755444368346
+          },
+          {
+            "month_end": "2025-05-31",
+            "return": 0.16010473700349204
+          },
+          {
+            "month_end": "2025-06-30",
+            "return": 0.18666173063987967
+          },
+          {
+            "month_end": "2025-07-31",
+            "return": 0.1027560367369531
+          },
+          {
+            "month_end": "2025-08-31",
+            "return": 0.034294423897424986
+          },
+          {
+            "month_end": "2025-09-30",
+            "return": 0.1694276935271395
+          },
+          {
+            "month_end": "2025-10-31",
+            "return": 0.11435665991385369
+          },
+          {
+            "month_end": "2025-11-30",
+            "return": -0.041234426629504606
+          },
+          {
+            "month_end": "2025-12-31",
+            "return": 0.02255360415479113
+          },
+          {
+            "month_end": "2026-01-31",
+            "return": 0.07932821949355828
+          },
+          {
+            "month_end": "2026-02-28",
+            "return": 0.043875252712441526
+          },
+          {
+            "month_end": "2026-03-31",
+            "return": -0.024893403906170675
+          },
+          {
+            "month_end": "2026-04-30",
+            "return": 0.22861115596042603
+          },
+          {
+            "month_end": "2026-05-31",
+            "return": 0.1707599357513876
+          },
+          {
+            "month_end": "2026-06-30",
+            "return": -0.015536349495836044
+          },
+          {
+            "month_end": "2026-07-31",
+            "return": -0.10710405261753919
+          },
+          {
+            "month_end": "2026-08-31",
+            "return": 0.1351630115896736
+          },
+          {
+            "month_end": "2026-09-30",
+            "return": 0.02664136738562628
+          },
+          {
+            "month_end": "2026-10-31",
+            "return": -0.1042220962189887
+          }
+        ],
+        "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+        "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+        "inception_date": "2024-10-31",
+        "final_observation_date": "2026-10-31",
+        "elapsed_days": 730,
+        "first_period_partial": false
+      },
+      "performance_adapter": "ACTUAL_SESSION_ANNUALIZATION_V1",
+      "trade_count": 435,
+      "logged_trade_count": 413,
+      "initialization_buy_count": 22,
+      "trade_count_note": "Includes original target initialization; preserved core trade CSV begins after initialization.",
+      "contributions_total": 5300.0,
+      "interpretation": "MATCHED_NEUTRAL_MECHANICS_CONTROL",
+      "scenario_id": "OLD_NEUTRAL_NONCHART",
+      "config": {
+        "requested_start": "2024-01-01",
+        "as_of": "2026-11-30T18:00:00Z",
+        "initial": 500.0,
+        "monthly": 200.0,
+        "fee": 0.0005,
+        "drift": 0.1,
+        "cash_target": 0.01,
+        "broker_minimum": 0.0,
+        "quantity_step": 0.0,
+        "prominence": 0.01,
+        "source_aging": "RETAIN_FRESH_UNTIL_SPENT",
+        "reserve_authorizations": {},
+        "test_type": "COMMON_WINDOW_ARCHITECTURE",
+        "bias_classification": "RETROSPECTIVE_SELECTION_SURVIVORSHIP",
+        "price_convention": "Provider forward-adjusted daily closes; distributions not separately credited.",
+        "execution_convention": "Monthly adjusted close; new chart signal from preceding completed session; no authenticated bid/ask claim.",
+        "chart_strength_model": "50 for any qualifying route; optional trend/cross bonuses assessed separately.",
+        "nonchart_model": "All seats assumed financially/strategically eligible, acceptable valuation (50), flat/mixed revisions (50), equal risk; old matched arm uses no reported earnings data.",
+        "missing_evidence_policy": "Strict mode withholds all unsupported decisions; neutral assumptions are allowed only in explicitly modeled research.",
+        "observation_dates": {
+          "2024-10-31": "2024-10-31",
+          "2024-11-30": "2024-11-29",
+          "2024-12-31": "2024-12-31",
+          "2025-01-31": "2025-01-31",
+          "2025-02-28": "2025-02-28",
+          "2025-03-31": "2025-03-31",
+          "2025-04-30": "2025-04-30",
+          "2025-05-31": "2025-05-30",
+          "2025-06-30": "2025-06-30",
+          "2025-07-31": "2025-07-31",
+          "2025-08-31": "2025-08-29",
+          "2025-09-30": "2025-09-30",
+          "2025-10-31": "2025-10-31",
+          "2025-11-30": "2025-11-28",
+          "2025-12-31": "2025-12-31",
+          "2026-01-31": "2026-01-30",
+          "2026-02-28": "2026-02-27",
+          "2026-03-31": "2026-03-31",
+          "2026-04-30": "2026-04-30",
+          "2026-05-31": "2026-05-29",
+          "2026-06-30": "2026-06-30",
+          "2026-07-31": "2026-07-31",
+          "2026-08-31": "2026-08-31",
+          "2026-09-30": "2026-09-30",
+          "2026-10-31": "2026-10-30"
+        },
+        "month_label_start": "2024-10-31",
+        "month_label_end": "2026-10-31",
+        "actual_start": "2024-10-31",
+        "actual_end": "2026-10-30",
+        "engine_policy": "LEGACY_ENGINE_PROXY_50_30_20",
+        "financial_input_mode": "NEUTRAL_NONCHART",
+        "initialization": "Automatic original target allocation",
+        "rounding": "Preserved original continuous fractional arithmetic"
+      },
+      "targets": {
+        "TPYP": 0.07,
+        "SGOV": 0.08,
+        "GLD": 0.03,
+        "ADBE": 0.02,
+        "SNPS": 0.02,
+        "TSM": 0.02,
+        "MP": 0.038587521663778164,
+        "FCX": 0.038587521663778164,
+        "LEU": 0.038587521663778164,
+        "VRT": 0.038587521663778164,
+        "BE": 0.038587521663778164,
+        "GEV": 0.038587521663778164,
+        "NVDA": 0.057881282495667256,
+        "QCOM": 0.057881282495667256,
+        "MU": 0.09488734835355288,
+        "LITE": 0.038587521663778164,
+        "MRVL": 0.038587521663778164,
+        "ORCL": 0.038587521663778164,
+        "NBIS": 0.038587521663778164,
+        "NET": 0.038587521663778164,
+        "PLTR": 0.09488734835355288,
+        "FN": 0.02
+      },
+      "inputs": [
+        {
+          "path": "macro-backtest/refill_dual/data/README.md",
+          "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+          "size_bytes": 4447,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+          "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+          "size_bytes": 612423,
+          "role": "daily_prices"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/earnings.csv",
+          "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+          "size_bytes": 5126,
+          "role": "reported_earnings_reference"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/provenance.json",
+          "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+          "size_bytes": 13078,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/current22.json",
+          "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+          "size_bytes": 664,
+          "role": "targets"
+        }
+      ],
+      "code_identity": {
+        "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+        "files": [
+          {
+            "path": "macro-backtest/backtest.py",
+            "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+          },
+          {
+            "path": "macro-backtest/performance_metrics.py",
+            "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+          },
+          {
+            "path": "macro-backtest/refill_dual/__init__.py",
+            "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+          },
+          {
+            "path": "macro-backtest/refill_dual/charts.py",
+            "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+          },
+          {
+            "path": "macro-backtest/refill_dual/engine.py",
+            "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+          },
+          {
+            "path": "macro-backtest/refill_dual/policy.py",
+            "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+          },
+          {
+            "path": "macro-backtest/refill_dual/runner.py",
+            "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+          }
+        ]
+      },
+      "execution_status": "EXECUTED",
+      "acceptance_status": "MODELED_MECHANICS",
+      "faithful_policy_acceptance": false,
+      "executed_at_utc": "2026-11-30T19:01:52.096261+00:00",
+      "result_path": "OLD_NEUTRAL_NONCHART/result.json"
+    },
+    {
+      "engine": "REFILL_V1_7_1",
+      "execution_status": "EXECUTED",
+      "evidence_mode": "model",
+      "faithful_policy_acceptance": false,
+      "acceptance_status": "MODELED_MECHANICS",
+      "performance": {
+        "metric_convention": "unitized_fee_inclusive_twr_v1",
+        "metrics": {
+          "ann_return": 0.8063262083225742,
+          "ann_vol": 0.33295776979487324,
+          "sharpe": 1.9689127894268201,
+          "sortino": 4.929716905044832,
+          "max_drawdown": -0.1156968546799767,
+          "worst_month": -0.10402043039674724,
+          "ending_value": 9995.20265444987,
+          "months": 24,
+          "undefined_reasons": {}
+        },
+        "initial_fee_return": -0.00041590000000046867,
+        "total_return": 2.2549008371283037,
+        "monthly_returns": [
+          {
+            "month_end": "2024-11-30",
+            "return": 0.17471719236334726
+          },
+          {
+            "month_end": "2024-12-31",
+            "return": -0.030049136335437043
+          },
+          {
+            "month_end": "2025-01-31",
+            "return": 0.06769834564993271
+          },
+          {
+            "month_end": "2025-02-28",
+            "return": -0.018911082151445546
+          },
+          {
+            "month_end": "2025-03-31",
+            "return": -0.08796169504656126
+          },
+          {
+            "month_end": "2025-04-30",
+            "return": 0.04014615688346557
+          },
+          {
+            "month_end": "2025-05-31",
+            "return": 0.16097916361654474
+          },
+          {
+            "month_end": "2025-06-30",
+            "return": 0.1814859233191759
+          },
+          {
+            "month_end": "2025-07-31",
+            "return": 0.10299872278661826
+          },
+          {
+            "month_end": "2025-08-31",
+            "return": 0.032976753470915776
+          },
+          {
+            "month_end": "2025-09-30",
+            "return": 0.1652724629171911
+          },
+          {
+            "month_end": "2025-10-31",
+            "return": 0.11585845785561477
+          },
+          {
+            "month_end": "2025-11-30",
+            "return": -0.041639723873533985
+          },
+          {
+            "month_end": "2025-12-31",
+            "return": 0.02287380002436401
+          },
+          {
+            "month_end": "2026-01-31",
+            "return": 0.07730994166713612
+          },
+          {
+            "month_end": "2026-02-28",
+            "return": 0.047067489342800695
+          },
+          {
+            "month_end": "2026-03-31",
+            "return": -0.025597652119470737
+          },
+          {
+            "month_end": "2026-04-30",
+            "return": 0.21893898921675725
+          },
+          {
+            "month_end": "2026-05-31",
+            "return": 0.1694369659559849
+          },
+          {
+            "month_end": "2026-06-30",
+            "return": -0.014673512178006609
+          },
+          {
+            "month_end": "2026-07-31",
+            "return": -0.10252778520678596
+          },
+          {
+            "month_end": "2026-08-31",
+            "return": 0.13041615168516807
+          },
+          {
+            "month_end": "2026-09-30",
+            "return": 0.02833412312928507
+          },
+          {
+            "month_end": "2026-10-31",
+            "return": -0.10402043039674724
+          }
+        ],
+        "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+        "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+        "inception_date": "2024-10-31",
+        "final_observation_date": "2026-10-30",
+        "elapsed_days": 729,
+        "first_period_partial": false
+      },
+      "contributions_total": 5300.0,
+      "fees_paid": 7.307673478255495,
+      "evidence_summary": {
+        "assumed_decisions": 550,
+        "missing_decisions": 0,
+        "verified_decisions": 0
+      },
+      "config": {
+        "requested_start": "2024-01-01",
+        "as_of": "2026-11-30T18:00:00Z",
+        "initial": 500.0,
+        "monthly": 200.0,
+        "fee": 0.0005,
+        "drift": 0.1,
+        "cash_target": 0.01,
+        "broker_minimum": 1.0,
+        "quantity_step": 0.0,
+        "prominence": 0.01,
+        "source_aging": "RETAIN_FRESH_UNTIL_SPENT",
+        "reserve_authorizations": {},
+        "test_type": "COMMON_WINDOW_ARCHITECTURE",
+        "bias_classification": "RETROSPECTIVE_SELECTION_SURVIVORSHIP",
+        "price_convention": "Provider forward-adjusted daily closes; distributions not separately credited.",
+        "execution_convention": "Monthly adjusted close; new chart signal from preceding completed session; no authenticated bid/ask claim.",
+        "chart_strength_model": "50 for any qualifying route; optional trend/cross bonuses assessed separately.",
+        "nonchart_model": "All seats assumed financially/strategically eligible, acceptable valuation (50), flat/mixed revisions (50), equal risk; old matched arm uses no reported earnings data.",
+        "missing_evidence_policy": "Strict mode withholds all unsupported decisions; neutral assumptions are allowed only in explicitly modeled research.",
+        "observation_dates": {
+          "2024-10-31": "2024-10-31",
+          "2024-11-30": "2024-11-29",
+          "2024-12-31": "2024-12-31",
+          "2025-01-31": "2025-01-31",
+          "2025-02-28": "2025-02-28",
+          "2025-03-31": "2025-03-31",
+          "2025-04-30": "2025-04-30",
+          "2025-05-31": "2025-05-30",
+          "2025-06-30": "2025-06-30",
+          "2025-07-31": "2025-07-31",
+          "2025-08-31": "2025-08-29",
+          "2025-09-30": "2025-09-30",
+          "2025-10-31": "2025-10-31",
+          "2025-11-30": "2025-11-28",
+          "2025-12-31": "2025-12-31",
+          "2026-01-31": "2026-01-30",
+          "2026-02-28": "2026-02-27",
+          "2026-03-31": "2026-03-31",
+          "2026-04-30": "2026-04-30",
+          "2026-05-31": "2026-05-29",
+          "2026-06-30": "2026-06-30",
+          "2026-07-31": "2026-07-31",
+          "2026-08-31": "2026-08-31",
+          "2026-09-30": "2026-09-30",
+          "2026-10-31": "2026-10-30"
+        },
+        "month_label_start": "2024-10-31",
+        "month_label_end": "2026-10-31",
+        "actual_start": "2024-10-31",
+        "actual_end": "2026-10-30",
+        "evidence_mode": "model"
+      },
+      "targets": {
+        "TPYP": 0.07,
+        "SGOV": 0.08,
+        "GLD": 0.03,
+        "ADBE": 0.02,
+        "SNPS": 0.02,
+        "TSM": 0.02,
+        "MP": 0.038587521663778164,
+        "FCX": 0.038587521663778164,
+        "LEU": 0.038587521663778164,
+        "VRT": 0.038587521663778164,
+        "BE": 0.038587521663778164,
+        "GEV": 0.038587521663778164,
+        "NVDA": 0.057881282495667256,
+        "QCOM": 0.057881282495667256,
+        "MU": 0.09488734835355288,
+        "LITE": 0.038587521663778164,
+        "MRVL": 0.038587521663778164,
+        "ORCL": 0.038587521663778164,
+        "NBIS": 0.038587521663778164,
+        "NET": 0.038587521663778164,
+        "PLTR": 0.09488734835355288,
+        "FN": 0.02
+      },
+      "final_cash_sources": {
+        "fresh": 0.009999999999820375,
+        "existing": 99.94254303273124,
+        "sgov": 0.0
+      },
+      "reserve_tier_ledger": {},
+      "interpretation": "MODELED_MECHANICS_COMPARISON",
+      "scenario_id": "NEW_V171_NEUTRAL_NONCHART",
+      "inputs": [
+        {
+          "path": "macro-backtest/refill_dual/data/README.md",
+          "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+          "size_bytes": 4447,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+          "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+          "size_bytes": 612423,
+          "role": "daily_prices"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/earnings.csv",
+          "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+          "size_bytes": 5126,
+          "role": "reported_earnings_reference"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/provenance.json",
+          "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+          "size_bytes": 13078,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/current22.json",
+          "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+          "size_bytes": 664,
+          "role": "targets"
+        }
+      ],
+      "code_identity": {
+        "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+        "files": [
+          {
+            "path": "macro-backtest/backtest.py",
+            "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+          },
+          {
+            "path": "macro-backtest/performance_metrics.py",
+            "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+          },
+          {
+            "path": "macro-backtest/refill_dual/__init__.py",
+            "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+          },
+          {
+            "path": "macro-backtest/refill_dual/charts.py",
+            "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+          },
+          {
+            "path": "macro-backtest/refill_dual/engine.py",
+            "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+          },
+          {
+            "path": "macro-backtest/refill_dual/policy.py",
+            "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+          },
+          {
+            "path": "macro-backtest/refill_dual/runner.py",
+            "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+          }
+        ]
+      },
+      "executed_at_utc": "2026-11-30T19:02:02.557734+00:00",
+      "trade_count": 380,
+      "result_path": "NEW_V171_NEUTRAL_NONCHART/result.json"
+    },
+    {
+      "engine": "REFILL_V1_7_1",
+      "execution_status": "EXECUTED",
+      "evidence_mode": "strict",
+      "faithful_policy_acceptance": false,
+      "acceptance_status": "MODELED_MECHANICS",
+      "performance": {
+        "metric_convention": "unitized_fee_inclusive_twr_v1",
+        "metrics": {
+          "ann_return": 0.0,
+          "ann_vol": 0.0,
+          "sharpe": null,
+          "sortino": null,
+          "max_drawdown": 0.0,
+          "worst_month": 0.0,
+          "ending_value": 5300.0,
+          "months": 24,
+          "undefined_reasons": {
+            "sharpe": "Insufficient observations or zero sample deviation under internal monthly convention.",
+            "sortino": "Insufficient observations or zero sample deviation under internal monthly convention."
+          }
+        },
+        "initial_fee_return": 0.0,
+        "total_return": 0.0,
+        "monthly_returns": [
+          {
+            "month_end": "2024-11-30",
+            "return": 0.0
+          },
+          {
+            "month_end": "2024-12-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-01-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-02-28",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-03-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-04-30",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-05-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-06-30",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-07-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-08-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-09-30",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-10-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-11-30",
+            "return": 0.0
+          },
+          {
+            "month_end": "2025-12-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-01-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-02-28",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-03-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-04-30",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-05-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-06-30",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-07-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-08-31",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-09-30",
+            "return": 0.0
+          },
+          {
+            "month_end": "2026-10-31",
+            "return": 0.0
+          }
+        ],
+        "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+        "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+        "inception_date": "2024-10-31",
+        "final_observation_date": "2026-10-30",
+        "elapsed_days": 729,
+        "first_period_partial": false
+      },
+      "contributions_total": 5300.0,
+      "fees_paid": 0.0,
+      "evidence_summary": {
+        "missing_decisions": 550,
+        "assumed_decisions": 0,
+        "verified_decisions": 0
+      },
+      "config": {
+        "requested_start": "2024-01-01",
+        "as_of": "2026-11-30T18:00:00Z",
+        "initial": 500.0,
+        "monthly": 200.0,
+        "fee": 0.0005,
+        "drift": 0.1,
+        "cash_target": 0.01,
+        "broker_minimum": 1.0,
+        "quantity_step": 0.0,
+        "prominence": 0.01,
+        "source_aging": "RETAIN_FRESH_UNTIL_SPENT",
+        "reserve_authorizations": {},
+        "test_type": "COMMON_WINDOW_ARCHITECTURE",
+        "bias_classification": "RETROSPECTIVE_SELECTION_SURVIVORSHIP",
+        "price_convention": "Provider forward-adjusted daily closes; distributions not separately credited.",
+        "execution_convention": "Monthly adjusted close; new chart signal from preceding completed session; no authenticated bid/ask claim.",
+        "chart_strength_model": "50 for any qualifying route; optional trend/cross bonuses assessed separately.",
+        "nonchart_model": "All seats assumed financially/strategically eligible, acceptable valuation (50), flat/mixed revisions (50), equal risk; old matched arm uses no reported earnings data.",
+        "missing_evidence_policy": "Strict mode withholds all unsupported decisions; neutral assumptions are allowed only in explicitly modeled research.",
+        "observation_dates": {
+          "2024-10-31": "2024-10-31",
+          "2024-11-30": "2024-11-29",
+          "2024-12-31": "2024-12-31",
+          "2025-01-31": "2025-01-31",
+          "2025-02-28": "2025-02-28",
+          "2025-03-31": "2025-03-31",
+          "2025-04-30": "2025-04-30",
+          "2025-05-31": "2025-05-30",
+          "2025-06-30": "2025-06-30",
+          "2025-07-31": "2025-07-31",
+          "2025-08-31": "2025-08-29",
+          "2025-09-30": "2025-09-30",
+          "2025-10-31": "2025-10-31",
+          "2025-11-30": "2025-11-28",
+          "2025-12-31": "2025-12-31",
+          "2026-01-31": "2026-01-30",
+          "2026-02-28": "2026-02-27",
+          "2026-03-31": "2026-03-31",
+          "2026-04-30": "2026-04-30",
+          "2026-05-31": "2026-05-29",
+          "2026-06-30": "2026-06-30",
+          "2026-07-31": "2026-07-31",
+          "2026-08-31": "2026-08-31",
+          "2026-09-30": "2026-09-30",
+          "2026-10-31": "2026-10-30"
+        },
+        "month_label_start": "2024-10-31",
+        "month_label_end": "2026-10-31",
+        "actual_start": "2024-10-31",
+        "actual_end": "2026-10-30",
+        "evidence_mode": "strict"
+      },
+      "targets": {
+        "TPYP": 0.07,
+        "SGOV": 0.08,
+        "GLD": 0.03,
+        "ADBE": 0.02,
+        "SNPS": 0.02,
+        "TSM": 0.02,
+        "MP": 0.038587521663778164,
+        "FCX": 0.038587521663778164,
+        "LEU": 0.038587521663778164,
+        "VRT": 0.038587521663778164,
+        "BE": 0.038587521663778164,
+        "GEV": 0.038587521663778164,
+        "NVDA": 0.057881282495667256,
+        "QCOM": 0.057881282495667256,
+        "MU": 0.09488734835355288,
+        "LITE": 0.038587521663778164,
+        "MRVL": 0.038587521663778164,
+        "ORCL": 0.038587521663778164,
+        "NBIS": 0.038587521663778164,
+        "NET": 0.038587521663778164,
+        "PLTR": 0.09488734835355288,
+        "FN": 0.02
+      },
+      "final_cash_sources": {
+        "fresh": 5300.0,
+        "existing": 0.0,
+        "sgov": 0.0
+      },
+      "reserve_tier_ledger": {},
+      "interpretation": "EVIDENCE_GUARD_DIAGNOSTIC_NOT_POLICY_PERFORMANCE",
+      "scenario_id": "NEW_V171_STRICT_EVIDENCE",
+      "inputs": [
+        {
+          "path": "macro-backtest/refill_dual/data/README.md",
+          "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+          "size_bytes": 4447,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+          "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+          "size_bytes": 612423,
+          "role": "daily_prices"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/earnings.csv",
+          "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+          "size_bytes": 5126,
+          "role": "reported_earnings_reference"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/provenance.json",
+          "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+          "size_bytes": 13078,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/current22.json",
+          "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+          "size_bytes": 664,
+          "role": "targets"
+        }
+      ],
+      "code_identity": {
+        "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+        "files": [
+          {
+            "path": "macro-backtest/backtest.py",
+            "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+          },
+          {
+            "path": "macro-backtest/performance_metrics.py",
+            "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+          },
+          {
+            "path": "macro-backtest/refill_dual/__init__.py",
+            "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+          },
+          {
+            "path": "macro-backtest/refill_dual/charts.py",
+            "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+          },
+          {
+            "path": "macro-backtest/refill_dual/engine.py",
+            "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+          },
+          {
+            "path": "macro-backtest/refill_dual/policy.py",
+            "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+          },
+          {
+            "path": "macro-backtest/refill_dual/runner.py",
+            "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+          }
+        ]
+      },
+      "executed_at_utc": "2026-11-30T19:02:08.496817+00:00",
+      "trade_count": 0,
+      "result_path": "NEW_V171_STRICT_EVIDENCE/result.json"
+    },
+    {
+      "engine": "REFILL_V1_7_1",
+      "execution_status": "EXECUTED",
+      "evidence_mode": "model",
+      "faithful_policy_acceptance": false,
+      "acceptance_status": "MODELED_MECHANICS",
+      "performance": {
+        "metric_convention": "unitized_fee_inclusive_twr_v1",
+        "metrics": {
+          "ann_return": 0.8008958484759625,
+          "ann_vol": 0.3335369685530802,
+          "sharpe": 1.9566582426000068,
+          "sortino": 4.90493944622153,
+          "max_drawdown": -0.11458353854064296,
+          "worst_month": -0.10568293866575607,
+          "ending_value": 9975.97565739536,
+          "months": 24,
+          "undefined_reasons": {}
+        },
+        "initial_fee_return": -0.00040590000000029214,
+        "total_return": 2.235399837540934,
+        "monthly_returns": [
+          {
+            "month_end": "2024-11-30",
+            "return": 0.1730349869898613
+          },
+          {
+            "month_end": "2024-12-31",
+            "return": -0.03639426164452586
+          },
+          {
+            "month_end": "2025-01-31",
+            "return": 0.06999298407189647
+          },
+          {
+            "month_end": "2025-02-28",
+            "return": -0.017342750369063964
+          },
+          {
+            "month_end": "2025-03-31",
+            "return": -0.08793601562747766
+          },
+          {
+            "month_end": "2025-04-30",
+            "return": 0.04013342356900895
+          },
+          {
+            "month_end": "2025-05-31",
+            "return": 0.16098628616305066
+          },
+          {
+            "month_end": "2025-06-30",
+            "return": 0.18092381664556934
+          },
+          {
+            "month_end": "2025-07-31",
+            "return": 0.10318215611549464
+          },
+          {
+            "month_end": "2025-08-31",
+            "return": 0.031842557029505114
+          },
+          {
+            "month_end": "2025-09-30",
+            "return": 0.16465403122484834
+          },
+          {
+            "month_end": "2025-10-31",
+            "return": 0.11719322504916807
+          },
+          {
+            "month_end": "2025-11-30",
+            "return": -0.04137283617389098
+          },
+          {
+            "month_end": "2025-12-31",
+            "return": 0.022150346895685402
+          },
+          {
+            "month_end": "2026-01-31",
+            "return": 0.07731615636155498
+          },
+          {
+            "month_end": "2026-02-28",
+            "return": 0.047091360703172436
+          },
+          {
+            "month_end": "2026-03-31",
+            "return": -0.025598239428956893
+          },
+          {
+            "month_end": "2026-04-30",
+            "return": 0.21893075953939012
+          },
+          {
+            "month_end": "2026-05-31",
+            "return": 0.1694127307300275
+          },
+          {
+            "month_end": "2026-06-30",
+            "return": -0.01412284734010183
+          },
+          {
+            "month_end": "2026-07-31",
+            "return": -0.10189980661332698
+          },
+          {
+            "month_end": "2026-08-31",
+            "return": 0.13040024600284017
+          },
+          {
+            "month_end": "2026-09-30",
+            "return": 0.028340346234434044
+          },
+          {
+            "month_end": "2026-10-31",
+            "return": -0.10568293866575607
+          }
+        ],
+        "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+        "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+        "inception_date": "2024-10-31",
+        "final_observation_date": "2026-10-30",
+        "elapsed_days": 729,
+        "first_period_partial": false
+      },
+      "contributions_total": 5300.0,
+      "fees_paid": 7.227210252452888,
+      "evidence_summary": {
+        "assumed_decisions": 550,
+        "missing_decisions": 0,
+        "verified_decisions": 0
+      },
+      "config": {
+        "requested_start": "2024-01-01",
+        "as_of": "2026-11-30T18:00:00Z",
+        "initial": 500.0,
+        "monthly": 200.0,
+        "fee": 0.0005,
+        "drift": 0.1,
+        "cash_target": 0.01,
+        "broker_minimum": 1.0,
+        "quantity_step": 0.0,
+        "prominence": 0.005,
+        "source_aging": "RETAIN_FRESH_UNTIL_SPENT",
+        "reserve_authorizations": {},
+        "test_type": "COMMON_WINDOW_ARCHITECTURE",
+        "bias_classification": "RETROSPECTIVE_SELECTION_SURVIVORSHIP",
+        "price_convention": "Provider forward-adjusted daily closes; distributions not separately credited.",
+        "execution_convention": "Monthly adjusted close; new chart signal from preceding completed session; no authenticated bid/ask claim.",
+        "chart_strength_model": "50 for any qualifying route; optional trend/cross bonuses assessed separately.",
+        "nonchart_model": "All seats assumed financially/strategically eligible, acceptable valuation (50), flat/mixed revisions (50), equal risk; old matched arm uses no reported earnings data.",
+        "missing_evidence_policy": "Strict mode withholds all unsupported decisions; neutral assumptions are allowed only in explicitly modeled research.",
+        "observation_dates": {
+          "2024-10-31": "2024-10-31",
+          "2024-11-30": "2024-11-29",
+          "2024-12-31": "2024-12-31",
+          "2025-01-31": "2025-01-31",
+          "2025-02-28": "2025-02-28",
+          "2025-03-31": "2025-03-31",
+          "2025-04-30": "2025-04-30",
+          "2025-05-31": "2025-05-30",
+          "2025-06-30": "2025-06-30",
+          "2025-07-31": "2025-07-31",
+          "2025-08-31": "2025-08-29",
+          "2025-09-30": "2025-09-30",
+          "2025-10-31": "2025-10-31",
+          "2025-11-30": "2025-11-28",
+          "2025-12-31": "2025-12-31",
+          "2026-01-31": "2026-01-30",
+          "2026-02-28": "2026-02-27",
+          "2026-03-31": "2026-03-31",
+          "2026-04-30": "2026-04-30",
+          "2026-05-31": "2026-05-29",
+          "2026-06-30": "2026-06-30",
+          "2026-07-31": "2026-07-31",
+          "2026-08-31": "2026-08-31",
+          "2026-09-30": "2026-09-30",
+          "2026-10-31": "2026-10-30"
+        },
+        "month_label_start": "2024-10-31",
+        "month_label_end": "2026-10-31",
+        "actual_start": "2024-10-31",
+        "actual_end": "2026-10-30",
+        "evidence_mode": "model"
+      },
+      "targets": {
+        "TPYP": 0.07,
+        "SGOV": 0.08,
+        "GLD": 0.03,
+        "ADBE": 0.02,
+        "SNPS": 0.02,
+        "TSM": 0.02,
+        "MP": 0.038587521663778164,
+        "FCX": 0.038587521663778164,
+        "LEU": 0.038587521663778164,
+        "VRT": 0.038587521663778164,
+        "BE": 0.038587521663778164,
+        "GEV": 0.038587521663778164,
+        "NVDA": 0.057881282495667256,
+        "QCOM": 0.057881282495667256,
+        "MU": 0.09488734835355288,
+        "LITE": 0.038587521663778164,
+        "MRVL": 0.038587521663778164,
+        "ORCL": 0.038587521663778164,
+        "NBIS": 0.038587521663778164,
+        "NET": 0.038587521663778164,
+        "PLTR": 0.09488734835355288,
+        "FN": 0.02
+      },
+      "final_cash_sources": {
+        "fresh": 0.00999999999986656,
+        "existing": 99.75637965332847,
+        "sgov": 0.0
+      },
+      "reserve_tier_ledger": {},
+      "interpretation": "MODELED_MECHANICS_COMPARISON",
+      "scenario_id": "NEW_V171_PIVOT_005",
+      "inputs": [
+        {
+          "path": "macro-backtest/refill_dual/data/README.md",
+          "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+          "size_bytes": 4447,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+          "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+          "size_bytes": 612423,
+          "role": "daily_prices"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/earnings.csv",
+          "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+          "size_bytes": 5126,
+          "role": "reported_earnings_reference"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/provenance.json",
+          "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+          "size_bytes": 13078,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/current22.json",
+          "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+          "size_bytes": 664,
+          "role": "targets"
+        }
+      ],
+      "code_identity": {
+        "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+        "files": [
+          {
+            "path": "macro-backtest/backtest.py",
+            "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+          },
+          {
+            "path": "macro-backtest/performance_metrics.py",
+            "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+          },
+          {
+            "path": "macro-backtest/refill_dual/__init__.py",
+            "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+          },
+          {
+            "path": "macro-backtest/refill_dual/charts.py",
+            "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+          },
+          {
+            "path": "macro-backtest/refill_dual/engine.py",
+            "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+          },
+          {
+            "path": "macro-backtest/refill_dual/policy.py",
+            "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+          },
+          {
+            "path": "macro-backtest/refill_dual/runner.py",
+            "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+          }
+        ]
+      },
+      "executed_at_utc": "2026-11-30T19:02:15.123288+00:00",
+      "trade_count": 378,
+      "result_path": "NEW_V171_PIVOT_005/result.json"
+    },
+    {
+      "engine": "REFILL_V1_7_1",
+      "execution_status": "EXECUTED",
+      "evidence_mode": "model",
+      "faithful_policy_acceptance": false,
+      "acceptance_status": "MODELED_MECHANICS",
+      "performance": {
+        "metric_convention": "unitized_fee_inclusive_twr_v1",
+        "metrics": {
+          "ann_return": 0.7249230535844913,
+          "ann_vol": 0.32584563807626304,
+          "sharpe": 1.8577168690630261,
+          "sortino": 4.386803165148778,
+          "max_drawdown": -0.11641724639678008,
+          "worst_month": -0.10875823918765393,
+          "ending_value": 9712.034078364932,
+          "months": 24,
+          "undefined_reasons": {}
+        },
+        "initial_fee_return": -0.0004055500000001988,
+        "total_return": 1.968705334512964,
+        "monthly_returns": [
+          {
+            "month_end": "2024-11-30",
+            "return": 0.0982032985075958
+          },
+          {
+            "month_end": "2024-12-31",
+            "return": -0.027583117895732645
+          },
+          {
+            "month_end": "2025-01-31",
+            "return": 0.06807522747758044
+          },
+          {
+            "month_end": "2025-02-28",
+            "return": -0.018298527796266062
+          },
+          {
+            "month_end": "2025-03-31",
+            "return": -0.09400374381538801
+          },
+          {
+            "month_end": "2025-04-30",
+            "return": 0.03872339523005852
+          },
+          {
+            "month_end": "2025-05-31",
+            "return": 0.16096741296992856
+          },
+          {
+            "month_end": "2025-06-30",
+            "return": 0.18130709900268283
+          },
+          {
+            "month_end": "2025-07-31",
+            "return": 0.10314372201485833
+          },
+          {
+            "month_end": "2025-08-31",
+            "return": 0.03278264449826307
+          },
+          {
+            "month_end": "2025-09-30",
+            "return": 0.1617067767640914
+          },
+          {
+            "month_end": "2025-10-31",
+            "return": 0.11446754968788397
+          },
+          {
+            "month_end": "2025-11-30",
+            "return": -0.04485224534958021
+          },
+          {
+            "month_end": "2025-12-31",
+            "return": 0.021697780869282646
+          },
+          {
+            "month_end": "2026-01-31",
+            "return": 0.0718793461779188
+          },
+          {
+            "month_end": "2026-02-28",
+            "return": 0.04172668557165338
+          },
+          {
+            "month_end": "2026-03-31",
+            "return": -0.025950250970297017
+          },
+          {
+            "month_end": "2026-04-30",
+            "return": 0.22312579791681397
+          },
+          {
+            "month_end": "2026-05-31",
+            "return": 0.17256361252164676
+          },
+          {
+            "month_end": "2026-06-30",
+            "return": -0.016512781176290736
+          },
+          {
+            "month_end": "2026-07-31",
+            "return": -0.10158186431744298
+          },
+          {
+            "month_end": "2026-08-31",
+            "return": 0.1269429711717116
+          },
+          {
+            "month_end": "2026-09-30",
+            "return": 0.030885327256440442
+          },
+          {
+            "month_end": "2026-10-31",
+            "return": -0.10875823918765393
+          }
+        ],
+        "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+        "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+        "inception_date": "2024-10-31",
+        "final_observation_date": "2026-10-30",
+        "elapsed_days": 729,
+        "first_period_partial": false
+      },
+      "contributions_total": 5300.0,
+      "fees_paid": 7.016023340941337,
+      "evidence_summary": {
+        "assumed_decisions": 550,
+        "missing_decisions": 0,
+        "verified_decisions": 0
+      },
+      "config": {
+        "requested_start": "2024-01-01",
+        "as_of": "2026-11-30T18:00:00Z",
+        "initial": 500.0,
+        "monthly": 200.0,
+        "fee": 0.0005,
+        "drift": 0.1,
+        "cash_target": 0.01,
+        "broker_minimum": 1.0,
+        "quantity_step": 0.0,
+        "prominence": 0.02,
+        "source_aging": "RETAIN_FRESH_UNTIL_SPENT",
+        "reserve_authorizations": {},
+        "test_type": "COMMON_WINDOW_ARCHITECTURE",
+        "bias_classification": "RETROSPECTIVE_SELECTION_SURVIVORSHIP",
+        "price_convention": "Provider forward-adjusted daily closes; distributions not separately credited.",
+        "execution_convention": "Monthly adjusted close; new chart signal from preceding completed session; no authenticated bid/ask claim.",
+        "chart_strength_model": "50 for any qualifying route; optional trend/cross bonuses assessed separately.",
+        "nonchart_model": "All seats assumed financially/strategically eligible, acceptable valuation (50), flat/mixed revisions (50), equal risk; old matched arm uses no reported earnings data.",
+        "missing_evidence_policy": "Strict mode withholds all unsupported decisions; neutral assumptions are allowed only in explicitly modeled research.",
+        "observation_dates": {
+          "2024-10-31": "2024-10-31",
+          "2024-11-30": "2024-11-29",
+          "2024-12-31": "2024-12-31",
+          "2025-01-31": "2025-01-31",
+          "2025-02-28": "2025-02-28",
+          "2025-03-31": "2025-03-31",
+          "2025-04-30": "2025-04-30",
+          "2025-05-31": "2025-05-30",
+          "2025-06-30": "2025-06-30",
+          "2025-07-31": "2025-07-31",
+          "2025-08-31": "2025-08-29",
+          "2025-09-30": "2025-09-30",
+          "2025-10-31": "2025-10-31",
+          "2025-11-30": "2025-11-28",
+          "2025-12-31": "2025-12-31",
+          "2026-01-31": "2026-01-30",
+          "2026-02-28": "2026-02-27",
+          "2026-03-31": "2026-03-31",
+          "2026-04-30": "2026-04-30",
+          "2026-05-31": "2026-05-29",
+          "2026-06-30": "2026-06-30",
+          "2026-07-31": "2026-07-31",
+          "2026-08-31": "2026-08-31",
+          "2026-09-30": "2026-09-30",
+          "2026-10-31": "2026-10-30"
+        },
+        "month_label_start": "2024-10-31",
+        "month_label_end": "2026-10-31",
+        "actual_start": "2024-10-31",
+        "actual_end": "2026-10-30",
+        "evidence_mode": "model"
+      },
+      "targets": {
+        "TPYP": 0.07,
+        "SGOV": 0.08,
+        "GLD": 0.03,
+        "ADBE": 0.02,
+        "SNPS": 0.02,
+        "TSM": 0.02,
+        "MP": 0.038587521663778164,
+        "FCX": 0.038587521663778164,
+        "LEU": 0.038587521663778164,
+        "VRT": 0.038587521663778164,
+        "BE": 0.038587521663778164,
+        "GEV": 0.038587521663778164,
+        "NVDA": 0.057881282495667256,
+        "QCOM": 0.057881282495667256,
+        "MU": 0.09488734835355288,
+        "LITE": 0.038587521663778164,
+        "MRVL": 0.038587521663778164,
+        "ORCL": 0.038587521663778164,
+        "NBIS": 0.038587521663778164,
+        "NET": 0.038587521663778164,
+        "PLTR": 0.09488734835355288,
+        "FN": 0.02
+      },
+      "final_cash_sources": {
+        "fresh": 0.009999999999823928,
+        "existing": 432.3050185417347,
+        "sgov": 0.0
+      },
+      "reserve_tier_ledger": {},
+      "interpretation": "MODELED_MECHANICS_COMPARISON",
+      "scenario_id": "NEW_V171_PIVOT_020",
+      "inputs": [
+        {
+          "path": "macro-backtest/refill_dual/data/README.md",
+          "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+          "size_bytes": 4447,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+          "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+          "size_bytes": 612423,
+          "role": "daily_prices"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/earnings.csv",
+          "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+          "size_bytes": 5126,
+          "role": "reported_earnings_reference"
+        },
+        {
+          "path": "macro-backtest/refill_dual/data/provenance.json",
+          "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+          "size_bytes": 13078,
+          "role": "provenance"
+        },
+        {
+          "path": "macro-backtest/refill_dual/current22.json",
+          "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+          "size_bytes": 664,
+          "role": "targets"
+        }
+      ],
+      "code_identity": {
+        "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+        "files": [
+          {
+            "path": "macro-backtest/backtest.py",
+            "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+          },
+          {
+            "path": "macro-backtest/performance_metrics.py",
+            "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+          },
+          {
+            "path": "macro-backtest/refill_dual/__init__.py",
+            "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+          },
+          {
+            "path": "macro-backtest/refill_dual/charts.py",
+            "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+          },
+          {
+            "path": "macro-backtest/refill_dual/engine.py",
+            "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+          },
+          {
+            "path": "macro-backtest/refill_dual/policy.py",
+            "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+          },
+          {
+            "path": "macro-backtest/refill_dual/runner.py",
+            "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+          }
+        ]
+      },
+      "executed_at_utc": "2026-11-30T19:02:19.962801+00:00",
+      "trade_count": 373,
+      "result_path": "NEW_V171_PIVOT_020/result.json"
+    }
+  ],
+  "limitations": [
+    "The new rule mechanics execute, but the long historical non-chart inputs are explicitly assumed, not reconstructed reviewer decisions.",
+    "The strict missing-evidence diagnostic is not an investable cash strategy and cannot establish policy superiority.",
+    "The legacy retained-earnings reference differs in inputs; the primary matched comparison uses OLD_NEUTRAL_NONCHART.",
+    "Current securities are retrospectively selected; these results do not demonstrate historical stock-selection skill.",
+    "Adjusted closes are a modeled execution/mark convention and omit authenticated spreads, taxes, impact and cash interest.",
+    "The provider does not establish a full dividend-reinvestment total-return specification.",
+    "Fresh cash is retained until spent by explicit research convention; fund room and pivot prominence are declared numerical proxies.",
+    "Old and new initialization, chart qualification, funding priorities and rounding differ by design; outcome differences reflect the combined mechanics."
+  ]
+}

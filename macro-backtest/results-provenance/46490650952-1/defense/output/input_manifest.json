@@ -1,0 +1,72 @@
+{
+  "inputs": [
+    {
+      "path": "macro-backtest/refill_dual/data/README.md",
+      "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+      "size_bytes": 4447,
+      "role": "provenance"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+      "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+      "size_bytes": 612423,
+      "role": "daily_prices"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/earnings.csv",
+      "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+      "size_bytes": 5126,
+      "role": "reported_earnings_reference"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/provenance.json",
+      "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+      "size_bytes": 13078,
+      "role": "provenance"
+    },
+    {
+      "path": "macro-backtest/refill_dual/current22.json",
+      "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+      "size_bytes": 664,
+      "role": "targets"
+    }
+  ],
+  "code": {
+    "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+    "files": [
+      {
+        "path": "macro-backtest/backtest.py",
+        "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+      },
+      {
+        "path": "macro-backtest/performance_metrics.py",
+        "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+      },
+      {
+        "path": "macro-backtest/refill_dual/__init__.py",
+        "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+      },
+      {
+        "path": "macro-backtest/refill_dual/charts.py",
+        "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+      },
+      {
+        "path": "macro-backtest/refill_dual/engine.py",
+        "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+      },
+      {
+        "path": "macro-backtest/refill_dual/policy.py",
+        "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+      },
+      {
+        "path": "macro-backtest/refill_dual/runner.py",
+        "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+      }
+    ]
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

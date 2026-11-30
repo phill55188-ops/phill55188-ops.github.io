@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "bundle_kind": "PUBLIC_MARKET_RESEARCH_INPUTS_ONLY",
+  "prepared_utc": "2026-11-30T18:21:59.471217+00:00",
+  "files": {
+    "daily.csv.gz": {
+      "compression": "gzip",
+      "compression_level": 9,
+      "gzip_mtime": 0,
+      "gzip_original_filename": "",
+      "compressed_bytes": 612423,
+      "sha256_compressed": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+      "decompressed_name": "daily.csv",
+      "decompressed_bytes": 1681484,
+      "sha256_decompressed": "0c03901b61a2d35dc033552cbf8266dcfa761a06874db99f95b9f6f56a815a6c",
+      "source_csv_bytes_preserved": true,
+      "columns": [
+        "ticker",
+        "date",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "rows": 27665,
+      "symbols": [
+        "ADBE",
+        "BE",
+        "FCX",
+        "FN",
+        "GEV",
+        "GLD",
+        "LEU",
+        "LITE",
+        "MP",
+        "MRVL",
+        "MU",
+        "NBIS",
+        "NET",
+        "NVDA",
+        "ORCL",
+        "PLTR",
+        "QCOM",
+        "QQQ",
+        "SGOV",
+        "SNPS",
+        "SPY",
+        "TPYP",
+        "TSM",
+        "VRT"
+      ],
+      "symbol_count": 24,
+      "minimum_date": "2021-12-02",
+      "maximum_date": "2026-11-27"
+    },
+    "earnings.csv": {
+      "bytes": 5126,
+      "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+      "source_csv_bytes_preserved": true,
+      "columns": [
+        "ticker",
+        "date",
+        "epsEstimate",
+        "epsActual",
+        "surprisePercent"
+      ],
+      "rows": 76,
+      "symbols": [
+        "ADBE",
+        "BE",
+        "FCX",
+        "FN",
+        "GEV",
+        "LEU",
+        "LITE",
+        "MP",
+        "MRVL",
+        "MU",
+        "NBIS",
+        "NET",
+        "NVDA",
+        "ORCL",
+        "PLTR",
+        "QCOM",
+        "SNPS",
+        "TSM",
+        "VRT"
+      ],
+      "symbol_count": 19,
+      "minimum_index_date": "2025-09-30",
+      "maximum_index_date": "2026-09-30"
+    }
+  },
+  "daily_source": {
+    "provider": "Webull native market-data connector",
+    "retrieved_utc": "2026-11-30T18:01:00Z",
+    "request": {
+      "category": [
+        "US_STOCK",
+        "US_ETF"
+      ],
+      "count_per_symbol": 1200,
+      "end_time_utc": "2026-11-28T00:00:00Z",
+      "timespan": "D",
+      "trading_sessions": "RTH"
+    },
+    "source_convention": "Daily and longer bars are provider forward-adjusted. Minute bars are unadjusted. Daily dates identify trading sessions, not a precise price-observation timestamp.",
+    "return_convention": "Provider-adjusted prices, not an independently authenticated exact total-return or reinvestment series. Cash-dividend effects are already present in the tested daily adjustments; do not add distributions again.",
+    "new_data_vintage": true,
+    "is_original_old_engine_provider_vintage": false,
+    "includes_incomplete_current_session": false,
+    "last_completed_session": "2026-11-27",
+    "source_urls": [
+      "https://developer.webull.com/apis/docs/reference/broker-market-data-api/query-batch-bars-using-post/",
+      "https://developer.webull.com/apis/docs/market-data-api/faq/",
+      "https://tortoisecapital.com/etf/tortoise-north-american-pipeline-etf/"
+    ],
+    "native_response_sha256": {
+      "funds_and_benchmarks": "3b52d473be022283365854c0c5280f42a1163a47e9946411c43f302a42bfbdeb",
+      "equities": "8fe322262c5a9809dd2f586e22232bea03c1b2a6d04dfc5e7ccb9aaf4bd438fa"
+    },
+    "adjustment_checks": {
+      "TPYP": {
+        "date": "2026-09-23",
+        "native_unadjusted_minute_close": 41.57,
+        "native_adjusted_daily_close": 41.2275,
+        "next_exdate": "2026-09-24",
+        "distribution": 0.3425,
+        "identity": "41.57 - 0.3425 = 41.2275"
+      },
+      "SGOV": {
+        "date": "2026-10-30",
+        "native_unadjusted_minute_close": 100.73,
+        "native_adjusted_daily_close": 100.401419,
+        "next_exdate": "2026-11-02",
+        "distribution": 0.328581,
+        "identity": "100.73 - 0.328581 = 100.401419"
+      }
+    },
+    "per_symbol": {
+      "ADBE": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "BE": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "FCX": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "FN": {
+        "rows": 1199,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "GEV": {
+        "rows": 671,
+        "first_session": "2024-03-27",
+        "last_session": "2026-11-27"
+      },
+      "GLD": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "LEU": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "LITE": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "MP": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "MRVL": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "MU": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "NBIS": {
+        "rows": 596,
+        "first_session": "2021-12-02",
+        "last_session": "2026-11-27"
+      },
+      "NET": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "NVDA": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "ORCL": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "PLTR": {
+        "rows": 1199,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "QCOM": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "QQQ": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "SGOV": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "SNPS": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "SPY": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "TPYP": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "TSM": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      },
+      "VRT": {
+        "rows": 1200,
+        "first_session": "2022-02-16",
+        "last_session": "2026-11-27"
+      }
+    },
+    "common_continuous_window": {
+      "start": "2024-10-21",
+      "end": "2026-11-27",
+      "sessions_per_symbol": 528,
+      "missing_symbol_sessions": 0,
+      "NBIS_63rd_uninterrupted_completed_bar": "2025-01-22",
+      "note": "NBIS older legacy/suspended history is discontinuous. Do not forward-fill across its 2022-2024 gaps."
+    },
+    "validation": {
+      "duplicate_symbol_dates": 0,
+      "nonpositive_prices": 0,
+      "invalid_ohlc_in_packaged_csv": 0,
+      "upstream_invalid_rows_excluded_before_packaging": [
+        {
+          "ticker": "FN",
+          "date": "2022-04-18",
+          "reason": "Open exceeds high."
+        },
+        {
+          "ticker": "PLTR",
+          "date": "2023-06-05",
+          "reason": "Open is below low."
+        }
+      ],
+      "packaging_transforms": "Lossless deterministic gzip only. The validated source CSV bytes are unchanged."
+    },
+    "monthly_aggregation_note": "Daily data stops November 27. November 2026 was incomplete at retrieval; the last fully completed calendar month is October 2026, with October 30 as its last trading observation."
+  },
+  "earnings_source": {
+    "provider": "Yahoo Finance via yfinance.Ticker.get_earnings_history(), captured in the existing historical engine inputs.",
+    "source_capture_time_utc": "2026-10-25T12:23:10.974194+00:00",
+    "recovered_utc_date": "2026-11-30",
+    "source_artifact_repository_relative_path": "macro-backtest/results-provenance/40192843132-1/defense/0022-engine-inputs.pickle",
+    "source_artifact_sha256": "4b114bee0b316200a28258c5164db032ee44c67a0921ab7c29f49d0f9db9942d",
+    "source_code_commit": "a8390d5856e89ddc149352e47e1fd5ea8fddbcd9",
+    "recovery_method": "Static inert pickle-opcode interpretation; no pickle.load and no executable REDUCE.",
+    "date_semantics": "Retained fiscal-period/provider-index dates. These are not authenticated earnings publication timestamps or historical forward-estimate vintage dates.",
+    "has_publication_timestamps": false,
+    "has_historical_forward_consensus_vintages": false,
+    "point_in_time_financial_gate_ledger": false,
+    "values": "epsEstimate, epsActual and surprisePercent copied byte for byte without rescaling or renaming.",
+    "per_symbol": {
+      "ADBE": {
+        "rows": 4,
+        "index_dates": [
+          "2025-11-30",
+          "2026-02-28",
+          "2026-05-31",
+          "2026-08-31"
+        ]
+      },
+      "BE": {
+        "rows": 4,
+        "index_dates": [
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ]
+      },
+      "FCX": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "FN": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "GEV": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "LEU": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "LITE": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "MP": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "MRVL": {
+        "rows": 4,
+        "index_dates": [
+          "2025-10-31",
+          "2026-01-31",
+          "2026-04-30",
+          "2026-07-31"
+        ]
+      },
+      "MU": {
+        "rows": 4,
+        "index_dates": [
+          "2025-11-30",
+          "2026-02-28",
+          "2026-05-31",
+          "2026-08-31"
+        ]
+      },
+      "NBIS": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "NET": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "NVDA": {
+        "rows": 4,
+        "index_dates": [
+          "2025-10-31",
+          "2026-01-31",
+          "2026-04-30",
+          "2026-07-31"
+        ]
+      },
+      "ORCL": {
+        "rows": 4,
+        "index_dates": [
+          "2025-11-30",
+          "2026-02-28",
+          "2026-05-31",
+          "2026-08-31"
+        ]
+      },
+      "PLTR": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "QCOM": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      },
+      "SNPS": {
+        "rows": 4,
+        "index_dates": [
+          "2025-10-31",
+          "2026-01-31",
+          "2026-04-30",
+          "2026-07-31"
+        ]
+      },
+      "TSM": {
+        "rows": 4,
+        "index_dates": [
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ]
+      },
+      "VRT": {
+        "rows": 4,
+        "index_dates": [
+          "2025-09-30",
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30"
+        ]
+      }
+    },
+    "usage": "Legacy reported-EPS/surprise input only. It does not establish when each value was knowable and must not be presented as a faithful historical forward-revision or valuation ledger."
+  },
+  "scope": {
+    "contains_positions": false,
+    "contains_balances": false,
+    "contains_trades": false,
+    "contains_account_identifiers": false,
+    "contains_private_document_ids": false,
+    "contains_canon_or_private_reports": false,
+    "contains_dated_gate_ledger": false
+  }
+}
