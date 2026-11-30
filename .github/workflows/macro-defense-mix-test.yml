@@ -13,6 +13,18 @@ on:
       - 'macro-backtest/fractional_diversifier_test.py'
       - '.github/workflows/macro-defense-mix-test.yml'
   workflow_dispatch:
+    inputs:
+      research_mode:
+        description: 'Preserved defense test or explicit paired refill research'
+        required: false
+        default: legacy_defense
+        type: choice
+        options: [legacy_defense, refill_dual]
+      as_of:
+        description: 'Paired research cutoff with timezone; only completed months are scored'
+        required: false
+        default: '2026-11-30T18:00:00Z'
+        type: string
 
 permissions:
   contents: write
@@ -27,6 +39,9 @@ jobs:
     if: github.actor != 'github-actions[bot]' && github.ref == 'refs/heads/macro-backtest-v08'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      RESEARCH_MODE: ${{ inputs.research_mode || 'legacy_defense' }}
+      RESEARCH_AS_OF: ${{ inputs.as_of || '2026-11-30T18:00:00Z' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,19 +53,40 @@ jobs:
       - name: Install dependencies
         run: pip install -r macro-backtest/requirements.txt 'exchange-calendars>=4,<5'
       - name: Run defensive mix comparison
-        run: >-
-          python macro-backtest/acceptance/acceptance_runtime.py capture
-          --root .
-          --bundle macro-backtest/results-provenance/${{ github.run_id }}-${{ github.run_attempt }}/defense
-          --harness macro-backtest/defense_mix_test.py
-          --output macro-backtest/results-defense-mix
+        id: capture_generation
+        run: |
+          case "${RESEARCH_MODE:-legacy_defense}" in
+            legacy_defense)
+              python macro-backtest/acceptance/acceptance_runtime.py capture \
+                --root . \
+                --bundle "macro-backtest/results-provenance/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/defense" \
+                --harness macro-backtest/defense_mix_test.py \
+                --output macro-backtest/results-defense-mix
+              ;;
+            refill_dual)
+              python macro-backtest/acceptance/acceptance_runtime.py capture \
+                --root . \
+                --bundle "macro-backtest/results-provenance/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/defense" \
+                --harness macro-backtest/refill_dual/runner.py \
+                --output macro-backtest/results-refill-dual -- \
+                --data-dir macro-backtest/refill_dual/data \
+                --output macro-backtest/results-refill-dual \
+                --as-of "${RESEARCH_AS_OF:-2026-11-30T18:00:00Z}"
+              ;;
+            *) echo 'Unknown research mode; no engine executed' >&2; exit 2 ;;
+          esac
       - name: Run fractionable diversifier comparison
+        if: inputs.research_mode != 'refill_dual'
         run: python macro-backtest/fractional_diversifier_test.py
       - name: Save defensive mix results
-        run: >-
-          python macro-backtest/persist_results.py
-          macro-backtest/results-defense-mix macro-backtest/results-provenance/${{ github.run_id }}-${{ github.run_attempt }}/defense
-          "Run defensive mix comparison"
+        run: |
+          case "${RESEARCH_MODE:-legacy_defense}" in
+            legacy_defense) output=macro-backtest/results-defense-mix; message='Run defensive mix comparison' ;;
+            refill_dual) output=macro-backtest/results-refill-dual; message='Run paired refill modeled mechanics comparison' ;;
+            *) echo 'Unknown research mode; no results persisted' >&2; exit 2 ;;
+          esac
+          python macro-backtest/persist_results.py "$output" \
+            "macro-backtest/results-provenance/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/defense" "$message"
       - name: Seal immutable captured evidence (not acceptance)
         env:
           CAPTURE_KIND: defense

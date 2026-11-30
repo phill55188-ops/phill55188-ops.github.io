@@ -8,8 +8,13 @@ from pathlib import Path
 REPOSITORY='phill55188-ops/phill55188-ops.github.io'
 HARNESS={
  'macro-backtest/defense_mix_test.py':('.github/workflows/macro-defense-mix-test.yml','COMMON_WINDOW_ARCHITECTURE'),
+ 'macro-backtest/refill_dual/runner.py':('.github/workflows/macro-defense-mix-test.yml','COMMON_WINDOW_ARCHITECTURE'),
  'macro-backtest/historical_validation.py':('.github/workflows/macro-historical-validation.yml',None),
 }
+
+def refill_support():
+    spec=importlib.util.spec_from_file_location('refill_capture',Path(__file__).with_name('refill_capture.py'))
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
 
 def sha(data):return hashlib.sha256(data).hexdigest()
 def dump(path,value):
@@ -86,6 +91,8 @@ class Capture:
         self.manifest['status']='CAPTURED';self.manifest['finished_at']=utc();dump(self.bundle/'capture-manifest.json',self.manifest)
     def run(self,output):
         """Instrument values at engine boundaries, without changing computations."""
+        if self.manifest['harness']=='macro-backtest/refill_dual/runner.py':
+            return refill_support().run(self,output,price_coverage)
         import yfinance as yf
         original_download=yf.download;original_earnings=yf.Ticker.get_earnings_history
         def download(*args,**kwargs):
@@ -210,6 +217,8 @@ def verify_bundle(bundle,run,record_paths,contract_dir,result_commit):
     require(persisted_manifest==(bundle/'capture-manifest.json').read_bytes(),'capture manifest differs from persisted commit')
     subprocess.run(['git','-C',str(root),'merge-base','--is-ancestor',m['execution']['code_commit'],result_commit],check=True)
     captured={x['path']:x['sha256'] for x in m['files']+m['outputs']}
+    paired=m.get('harness')=='macro-backtest/refill_dual/runner.py'
+    if paired:refill_support().verify_sources(root,bundle,m,price_coverage)
     for path,digest in captured.items():
         p=(bundle/path).resolve();require(p.is_relative_to(bundle),'capture path escape');require(sha(p.read_bytes())==digest,'captured bytes changed: '+path)
         persisted=subprocess.check_output(['git','-C',str(root),'show',result_commit+':'+prefix+'/'+path]);require(sha(persisted)==digest,'captured input/output not in persisted commit: '+path)
@@ -218,7 +227,9 @@ def verify_bundle(bundle,run,record_paths,contract_dir,result_commit):
     outputs=[];covered=[]
     for path in record_paths:
         r=load(path);ident=r['identity'];require(all(ident.get(k)==v for k,v in m['execution'].items()),'sidecar runtime identity mismatch')
+        if paired:require(ident['information_set']==refill_support().INFORMATION_SET,'paired information set differs from capture')
         calls=[c for c in m['calls'] if c['scenario_id']==r['scenario_id'] and c['test_type']==ident['test_type']];require(len(calls)==1,'scenario capture missing or ambiguous');call=calls[0]
+        if paired:require(r['actual_end']==call['actual_end'],'paired actual end differs from captured observation')
         if ident['test_type']!='COMMON_WINDOW_ARCHITECTURE':
             h=verify_history(root,bundle,m,captured)
             require(r['inputs']['historical_manifest']==pref(h['evidence']),'historical manifest differs from captured evidence')
@@ -236,7 +247,9 @@ def verify_bundle(bundle,run,record_paths,contract_dir,result_commit):
         receipt={'identity':ident,'inputs':r['inputs'],'status':run['status'],'conclusion':run['conclusion'],'artifact':r['artifact'],'receipt_source':source,'verified_at':utc()}
         result=module.validate(r,receipt,root);outputs.append({'scenario_id':r['scenario_id'],'result':result,'receipt':receipt});covered.append(r['scenario_id'])
     require(sorted(covered)==sorted(c['scenario_id'] for c in m['calls']),'some captured scenarios are not accepted')
-    return {'status':'ACCEPTED','provider_workflow_checked':True,'capture_manifest_sha256':sha((bundle/'capture-manifest.json').read_bytes()),'results':outputs,'trade_authority':False}
+    accepted={'status':'ACCEPTED','provider_workflow_checked':True,'capture_manifest_sha256':sha((bundle/'capture-manifest.json').read_bytes()),'results':outputs,'trade_authority':False}
+    if paired:accepted.update(acceptance_scope='MODELED_MECHANICS',faithful_policy_acceptance=False)
+    return accepted
 
 def evidence_root(bundle,manifest):
     parts=Path(manifest['bundle_path']).parts
@@ -289,6 +302,10 @@ def prepare_records(bundle,result_commit,output_dir,historical=False):
     history={'status':'NOT_APPLICABLE','scope':'Retrospective captured public engine configuration; not historical thesis/event evidence.','missing_items':[],'items':[]}
     dump(out/'historical-manifest.json',history);h={'path':relative(out/'historical-manifest.json',root),'sha256':sha((out/'historical-manifest.json').read_bytes())}
     info='Retrospective public engine configuration captured for this exact run; current-canon alignment is not independently verified.'
+    paired=m.get('harness')=='macro-backtest/refill_dual/runner.py'
+    if paired:
+        refill_support().verify_sources(root,bundle,m,price_coverage)
+        info=refill_support().INFORMATION_SET
     if historical:
         transport=verify_history(root,bundle,m,{x['path']:x['sha256'] for x in m['files']+m['outputs']})
         h={**transport['evidence'],'path':prefix+'/'+transport['evidence']['path']}
@@ -302,6 +319,7 @@ def prepare_records(bundle,result_commit,output_dir,historical=False):
             payload=json.loads((bundle/raw['path']).read_text())
             if not isinstance(payload,dict):continue
             candidates=payload.get('summary',[])+payload.get('results',[])+payload.get('smart_refill_backtest',{}).get('results',[])
+            if paired:candidates+=[{**x,'strategy':x.get('scenario_id')} for x in payload.get('scenarios',[])]
             if historical and 'metrics' in payload:candidates=[{'performance':payload.get('performance'),'strategy':'historical_single_run'}]
             for metric in candidates:
                 if metric.get('strategy')==call['scenario_id']:matches.append((raw,metric))
@@ -316,6 +334,9 @@ def prepare_records(bundle,result_commit,output_dir,historical=False):
             profile=transport['bias_profile']
             record.update(anchor_date=call['requested_start'],bias_profile=profile,anchor_controls=transport['anchor_controls'],bias_classification='SUPPORTED_SUBSET_ONLY' if profile['completeness']=='SUPPORTED_SUBSET' else 'HISTORICAL_SCOPE_LIMITED',start_reason='Captured first valid historical engine observation',limitations=['Public reviewed source bytes bound to executed code and output commit; historical factual truth is not independently authenticated.','Investment performance excludes external flows and includes trading fees; ending wealth is separate, legacy value growth is not current investment performance.','No trade authority; source completeness applies only to declared scope.']+(['Omitted history: '+str(profile['omitted_scope'])] if profile['completeness']=='SUPPORTED_SUBSET' else []))
         record['limitations'].append('Monthly volatility/internal ratios use sqrt(12) and are not duration-normalized; first interval may be partial. first_period_partial is a calendar-inception flag, not exchange-session completeness proof.')
+        if paired:
+            record['actual_end']=call['actual_end']
+            record['limitations'].append('MODELED_MECHANICS only. Full historical policy acceptance is false; strict evidence mode diagnoses missing evidence and does not establish historical policy performance.')
         path=out/f'result-{i:03d}.json';dump(path,record);records.append(str(path))
     return records
 

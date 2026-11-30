@@ -83,6 +83,20 @@ def validate(record, receipt, root, now=None):
         if 'performance' in raw_result and record['scenario_id']=='historical_single_run':candidates=[{'strategy':'historical_single_run','performance':raw_result['performance']}]
         candidates+=raw_result.get('summary',[])+raw_result.get('results',[])
         candidates+=raw_result.get('smart_refill_backtest',{}).get('results',[])
+        if config.get('research_claim')=='MODELED_MECHANICS':
+            need(raw_result.get('study_type')=='MODELED_MECHANICS_COMPARISON','paired study type must be modeled mechanics')
+            need(raw_result.get('full_policy_historical_acceptance') is False,'top-level full historical policy acceptance must be false')
+            need(raw_result.get('execution_status')=='EXECUTED','paired study was not executed')
+            need(kind=='COMMON_WINDOW_ARCHITECTURE' and config.get('faithful_policy_acceptance') is False,'paired result must remain modeled mechanics only')
+            selected=[x for x in raw_result.get('scenarios',[]) if x.get('scenario_id')==record['scenario_id']]
+            need(len(selected)==1,'paired raw scenario missing or ambiguous')
+            selected=selected[0]
+            need(selected.get('acceptance_status')=='MODELED_MECHANICS' and selected.get('faithful_policy_acceptance') is False,'paired result must remain modeled mechanics only')
+            need(selected.get('execution_status')=='EXECUTED','paired scenario was not executed')
+            need(selected.get('code_identity')==config.get('code_identity'),'paired raw code identity differs from captured declaration')
+            need(raw_result.get('code_identity')==config.get('code_identity') and raw_result.get('inputs')==config.get('consumed_inputs'),'paired top-level identity differs from captured declaration')
+            need(selected.get('config')==config.get('runner_config') and selected.get('targets')==config.get('targets') and selected.get('inputs')==config.get('consumed_inputs') and selected.get('engine')==config.get('engine'),'paired raw configuration differs from captured engine declaration')
+            candidates+=[{**x,'strategy':x.get('scenario_id')} for x in raw_result.get('scenarios',[])]
     names=['ann_return','ann_vol','sharpe','sortino','max_drawdown','worst_month','ending_value','months']
     def metric_match(c):
         if c.get('strategy','historical_single_run')!=record['scenario_id']:return False
@@ -108,7 +122,9 @@ def validate(record, receipt, root, now=None):
     need(asof<=today,'future check date'); start=dt.date.fromisoformat(record['actual_start']);end=dt.date.fromisoformat(record['actual_end'])
     need(dt.date.fromisoformat(record['requested_start'])<=start<end<asof.replace(day=1),'start/end or incomplete current-month violation')
     dates=[dt.date.fromisoformat(x) for x in record['return_month_ends']]
-    need(dates==sorted(dates) and dates[-1]==end and len(dates)==record['metrics']['months'],'return count/order/end mismatch')
+    modeled=config.get('research_claim')=='MODELED_MECHANICS'
+    expected_label=end.replace(day=calendar.monthrange(end.year,end.month)[1]) if modeled else end
+    need(dates==sorted(dates) and dates[-1]==expected_label and len(dates)==record['metrics']['months'],'return count/order/end mismatch')
     need(all(d.day==calendar.monthrange(d.year,d.month)[1] and start<d<asof.replace(day=1) for d in dates),'invalid or partial monthly label')
     need(sorted(x['path'] for x in record['data_coverage'])==sorted(x['path'] for x in record['inputs']['data']),'dataset coverage mismatch')
     for coverage in record['data_coverage']:
@@ -128,6 +144,9 @@ def validate(record, receipt, root, now=None):
     need([x['month_end'] for x in perf['monthly_returns']]==record['return_month_ends'],'performance monthly labels mismatch')
     inception=dt.date.fromisoformat(perf['inception_date']);final=dt.date.fromisoformat(perf['final_observation_date'])
     need(inception<=start and inception<final<=end,'performance window mismatch')
+    if modeled:
+        need(final==end,'paired actual end must equal performance final observation')
+        need(all(x['months'][-1]['last_observation']==str(end) for x in record['data_coverage']),'paired actual end must equal retained observation')
     need(perf['elapsed_days']==(final-inception).days,'performance elapsed-day mismatch')
     need(perf['first_period_partial']==(inception.day!=calendar.monthrange(inception.year,inception.month)[1]),'partial first-period disclosure mismatch')
     need(perf['cashflow_timing']=='External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.','unsupported cashflow timing')

@@ -27,6 +27,8 @@ def evaluate(checkout,capture,provider_run,verified_capture,output):
         result=module.verify_bundle(bundle,run,paths,HERE,proof['result_commit'])
         result['persisted_capture']=proof
         result['scope']='primary captured harness only; supplemental benchmark/stress outputs are not certified'
+        if result.get('acceptance_scope')=='MODELED_MECHANICS':
+            result['scope']='MODELED_MECHANICS: captured paired research only; full historical policy acceptance is false and strict evidence mode is a missing-evidence diagnostic.'
         output.write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
         exported=output.parent/'acceptance-records';exported.mkdir(exist_ok=False)
         for p in paths:shutil.copy2(p,exported/pathlib.Path(p).name)
