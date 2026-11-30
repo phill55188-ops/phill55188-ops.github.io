@@ -1,0 +1,3012 @@
+{
+  "engine": "LEGACY_ENGINE_PROXY_50_30_20",
+  "performance": {
+    "metric_convention": "unitized_fee_inclusive_twr_v1",
+    "metrics": {
+      "ann_return": 0.8226439740798259,
+      "ann_vol": 0.3410513831664152,
+      "sharpe": 1.9569285135436705,
+      "sortino": 4.915361788163568,
+      "max_drawdown": -0.11963149962833564,
+      "worst_month": -0.10585679074921561,
+      "ending_value": 10082.256106795523,
+      "months": 24,
+      "undefined_reasons": {}
+    },
+    "initial_fee_return": -0.0004949999999995791,
+    "total_return": 2.3138515083043245,
+    "monthly_returns": [
+      {
+        "month_end": "2024-11-30",
+        "return": 0.1814446928608735
+      },
+      {
+        "month_end": "2024-12-31",
+        "return": -0.03646917749187495
+      },
+      {
+        "month_end": "2025-01-31",
+        "return": 0.07613073073201426
+      },
+      {
+        "month_end": "2025-02-28",
+        "return": -0.016658437204817522
+      },
+      {
+        "month_end": "2025-03-31",
+        "return": -0.09198769292867792
+      },
+      {
+        "month_end": "2025-04-30",
+        "return": 0.043885755444368346
+      },
+      {
+        "month_end": "2025-05-31",
+        "return": 0.16010473700349204
+      },
+      {
+        "month_end": "2025-06-30",
+        "return": 0.18666173063987967
+      },
+      {
+        "month_end": "2025-07-31",
+        "return": 0.1027560367369531
+      },
+      {
+        "month_end": "2025-08-31",
+        "return": 0.034294423897424986
+      },
+      {
+        "month_end": "2025-09-30",
+        "return": 0.16942769353526232
+      },
+      {
+        "month_end": "2025-10-31",
+        "return": 0.11519673174251266
+      },
+      {
+        "month_end": "2025-11-30",
+        "return": -0.04179946917039068
+      },
+      {
+        "month_end": "2025-12-31",
+        "return": 0.022350093665197468
+      },
+      {
+        "month_end": "2026-01-31",
+        "return": 0.07870363869722063
+      },
+      {
+        "month_end": "2026-02-28",
+        "return": 0.04307957483287672
+      },
+      {
+        "month_end": "2026-03-31",
+        "return": -0.025203194466815182
+      },
+      {
+        "month_end": "2026-04-30",
+        "return": 0.2283153921883887
+      },
+      {
+        "month_end": "2026-05-31",
+        "return": 0.1694207396386136
+      },
+      {
+        "month_end": "2026-06-30",
+        "return": -0.015405483972374068
+      },
+      {
+        "month_end": "2026-07-31",
+        "return": -0.10585679074921561
+      },
+      {
+        "month_end": "2026-08-31",
+        "return": 0.13267020893276515
+      },
+      {
+        "month_end": "2026-09-30",
+        "return": 0.027323655093043797
+      },
+      {
+        "month_end": "2026-10-31",
+        "return": -0.1035592370529893
+      }
+    ],
+    "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+    "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+    "inception_date": "2024-10-31",
+    "final_observation_date": "2026-10-30",
+    "elapsed_days": 729,
+    "first_period_partial": false
+  },
+  "raw_engine_performance": {
+    "metric_convention": "unitized_fee_inclusive_twr_v1",
+    "metrics": {
+      "ann_return": 0.8211458070850093,
+      "ann_vol": 0.3410513831664152,
+      "sharpe": 1.9569285135436705,
+      "sortino": 4.915361788163568,
+      "max_drawdown": -0.11963149962833564,
+      "worst_month": -0.10585679074921561,
+      "ending_value": 10082.256106795523,
+      "months": 24,
+      "undefined_reasons": {}
+    },
+    "initial_fee_return": -0.0004949999999995791,
+    "total_return": 2.3138515083043245,
+    "monthly_returns": [
+      {
+        "month_end": "2024-11-30",
+        "return": 0.1814446928608735
+      },
+      {
+        "month_end": "2024-12-31",
+        "return": -0.03646917749187495
+      },
+      {
+        "month_end": "2025-01-31",
+        "return": 0.07613073073201426
+      },
+      {
+        "month_end": "2025-02-28",
+        "return": -0.016658437204817522
+      },
+      {
+        "month_end": "2025-03-31",
+        "return": -0.09198769292867792
+      },
+      {
+        "month_end": "2025-04-30",
+        "return": 0.043885755444368346
+      },
+      {
+        "month_end": "2025-05-31",
+        "return": 0.16010473700349204
+      },
+      {
+        "month_end": "2025-06-30",
+        "return": 0.18666173063987967
+      },
+      {
+        "month_end": "2025-07-31",
+        "return": 0.1027560367369531
+      },
+      {
+        "month_end": "2025-08-31",
+        "return": 0.034294423897424986
+      },
+      {
+        "month_end": "2025-09-30",
+        "return": 0.16942769353526232
+      },
+      {
+        "month_end": "2025-10-31",
+        "return": 0.11519673174251266
+      },
+      {
+        "month_end": "2025-11-30",
+        "return": -0.04179946917039068
+      },
+      {
+        "month_end": "2025-12-31",
+        "return": 0.022350093665197468
+      },
+      {
+        "month_end": "2026-01-31",
+        "return": 0.07870363869722063
+      },
+      {
+        "month_end": "2026-02-28",
+        "return": 0.04307957483287672
+      },
+      {
+        "month_end": "2026-03-31",
+        "return": -0.025203194466815182
+      },
+      {
+        "month_end": "2026-04-30",
+        "return": 0.2283153921883887
+      },
+      {
+        "month_end": "2026-05-31",
+        "return": 0.1694207396386136
+      },
+      {
+        "month_end": "2026-06-30",
+        "return": -0.015405483972374068
+      },
+      {
+        "month_end": "2026-07-31",
+        "return": -0.10585679074921561
+      },
+      {
+        "month_end": "2026-08-31",
+        "return": 0.13267020893276515
+      },
+      {
+        "month_end": "2026-09-30",
+        "return": 0.027323655093043797
+      },
+      {
+        "month_end": "2026-10-31",
+        "return": -0.1035592370529893
+      }
+    ],
+    "cashflow_timing": "External contributions issue units at contemporaneous pre-flow NAV; trades and fees then change NAV; same-date event order preserved.",
+    "annualization_basis": "Cumulative unit NAV annualized over actual inception-to-final-observation calendar days using 365.25; volatility and internal ratios use sqrt(12) monthly sampling.",
+    "inception_date": "2024-10-31",
+    "final_observation_date": "2026-10-31",
+    "elapsed_days": 730,
+    "first_period_partial": false
+  },
+  "performance_adapter": "ACTUAL_SESSION_ANNUALIZATION_V1",
+  "trades": [
+    {
+      "date": "2024-11-30",
+      "ticker": "BE",
+      "side": "SELL",
+      "dollars": 24.624946974496545
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 15.748036619412147
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 23.12599599078797
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 9.199364655422883
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 13.609680833582534
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 6.128866488920631
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 6.085408535363175
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 17.59782583260037
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 11.580455323629181
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 28.42123740593655
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 10.67823865962265
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 15.646172704723629
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 5.028150146723593
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 4.946034656848589
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 9.274510985540214
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 9.15250176854273
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 8.562654446365606
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 8.198956093844288
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 7.9962793569299855
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 7.925346326144904
+    },
+    {
+      "date": "2024-11-30",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 2.799991695665325
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 15.566845885348236
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 13.45598877411166
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 5.472865991875874
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 14.787262301708573
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 14.530597614664053
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 12.427040234194319
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 26.731479844487254
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 10.833242319777476
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 5.609222811597052
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 5.495996483948362
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 9.945829176795115
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 9.612673971566924
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 9.067625471290132
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 4.415703892930585
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 11.220391376966852
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 11.096735454670068
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 7.059366603442406
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 2.2728059510278946
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 4.208874297738291
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 4.478007863228454
+    },
+    {
+      "date": "2024-12-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 2.239003931592265e-05
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 16.999397147494676
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 21.587239738140397
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 6.240876442682719
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 21.717229273632313
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 12.588652593436606
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 5.788174656254142
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 5.780002725807101
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 10.49463353566545
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 10.057123595662112
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 9.692976034145431
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 9.433603003349631
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 4.313629399584649
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 8.25812808824108
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 3.8767377455913667
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 18.256911731280667
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 18.18875387163746
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 8.821414894041453
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 5.172397568452206
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 2.5861987841935274e-05
+    },
+    {
+      "date": "2025-01-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 1.2931167248098063e-10
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 10.650059281949396
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 14.035695350916185
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 4.710782103084384
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 15.827541680829896
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 15.813156293979013
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 15.18124093510152
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 6.988118736474927
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 6.79643656878326
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 12.11852743713915
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 16.90590296548676
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 5.43681499065859
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 9.507651321184667
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 8.048371355202818
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 3.5278977804556604
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 6.037780747163289
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 13.963308130230985
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 13.581078987739517
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 5.518205613860388
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 7.504162354023606
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 4.501515955667472
+    },
+    {
+      "date": "2025-02-28",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 1.5516227892887713
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 2.7635154217176847
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 5.221421314295995
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 21.819523684386617
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 21.55733065894455
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 20.683880964820005
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 15.858197893469502
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 14.949658936267063
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 12.60694046494664
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 11.328038408484218
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 14.88292644079067
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 4.948794120433732
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 8.902389779855412
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 7.569611453271108
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 3.5763879023121348
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 16.135429456965696
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 3.1585444183309797
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 5.4733282128654395
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 1.758643402603422
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 6.106674012985097
+    },
+    {
+      "date": "2025-03-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 3.053337006519996e-05
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "PLTR",
+      "side": "SELL",
+      "dollars": 29.736073861528865
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 22.84667635379519
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 20.779766665324047
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 3.524712409162305
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 41.28365752116615
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 14.14127990508662
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 13.994989417804277
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 13.267917748184686
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 13.154713270029411
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 18.230977248397934
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 5.96684032755077
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 5.181159979995858
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 14.92473204483342
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 9.65552758496274
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 9.320516724973452
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 4.168767172770121
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 3.216417385333557
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 6.124651490920655
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 5.843020555982996
+    },
+    {
+      "date": "2025-04-30",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 1.4436121260153563
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "LEU",
+      "side": "SELL",
+      "dollars": 33.44431382614766
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "NBIS",
+      "side": "SELL",
+      "dollars": 23.103200186500203
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 32.00260183120827
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 37.92254955102052
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 14.43358235129984
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 25.90098984098826
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 30.021978202546833
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 17.9790390895525
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 9.225190439726845
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 16.426762776530765
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 13.940992640239799
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 5.86212410711466
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 26.845601733193632
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 4.858805986526491
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 4.014341353547543
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 6.628177061522791
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 3.392005382956043
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 2.2636696269364833
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 1.1318348132505207e-05
+    },
+    {
+      "date": "2025-05-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 5.659472890329198e-11
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "MP",
+      "side": "SELL",
+      "dollars": 21.52914235522161
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "LEU",
+      "side": "SELL",
+      "dollars": 14.36234290692228
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "NBIS",
+      "side": "SELL",
+      "dollars": 19.72312223792909
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 39.817898005289635
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 48.7105882281692
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 18.22070524806543
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 15.357274383559343
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 51.19489056802266
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 22.33202739036477
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 7.647467722719526
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 12.895117980295169
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 17.8317137307626
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 10.459028252352056
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 4.4833786796291335
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 0.4751192310261523
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 2.375596150017145e-06
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 1.1880274541908875e-11
+    },
+    {
+      "date": "2025-06-30",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 3.552713678800501e-15
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "MP",
+      "side": "SELL",
+      "dollars": 74.1758031850689
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "BE",
+      "side": "SELL",
+      "dollars": 45.32971008668986
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 35.82811238071565
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 38.56343268670983
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 15.305959524309614
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 78.48928983931518
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 41.44118128584054
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 14.148964693966605
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 26.54906057136263
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 20.7820774125955
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 13.847917391679772
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 12.73780933740602
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 12.73611678873823
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 4.0918221115350875
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 2.045911055859051e-05
+    },
+    {
+      "date": "2025-07-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 1.0229683766738162e-10
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "BE",
+      "side": "SELL",
+      "dollars": 41.44033852918989
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "LITE",
+      "side": "SELL",
+      "dollars": 17.125905968422984
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "NBIS",
+      "side": "SELL",
+      "dollars": 20.717861515446202
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 19.593341832004853
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 24.158120705043473
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 4.4472050750496095
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 40.1989561937679
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 28.11166742939281
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 23.172464144516837
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 11.132505745545458
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 20.011056496115046
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 29.835470071794674
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 9.61861147777826
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 36.198950344370814
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 13.691753664353186
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 6.480316995169332
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 6.056935720200698
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 3.3924071987451256
+    },
+    {
+      "date": "2025-08-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 1.696203599266255e-05
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "LEU",
+      "side": "SELL",
+      "dollars": 44.07388850277309
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "BE",
+      "side": "SELL",
+      "dollars": 52.61151313103525
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "MU",
+      "side": "SELL",
+      "dollars": 61.23911785888089
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "NBIS",
+      "side": "SELL",
+      "dollars": 59.070902213184354
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 50.65975102923733
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 64.59079409228491
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 11.683427003270992
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 32.06144162477656
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 47.012329799841766
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 20.863191442660195
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 29.71121561426984
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 35.96841235574516
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 5.807222340645865
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 17.18973610532464
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 32.346875289591566
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 38.56710499091628
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 0.7822393043963274
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 9.031859996102298
+    },
+    {
+      "date": "2025-09-30",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 12.422943216269246
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "VRT",
+      "side": "SELL",
+      "dollars": 20.431703037444578
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "BE",
+      "side": "SELL",
+      "dollars": 69.50893961512244
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "MU",
+      "side": "SELL",
+      "dollars": 75.66033464734073
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 68.43678283475379
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 55.92915447544402
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 16.68374231762877
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 37.8460358415752
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 16.048343575214687
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 25.879375629667038
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 21.487115761801093
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 36.18052011375951
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 17.463376486916616
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 7.533436713556753
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 18.79018235020078
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 36.08918980491591
+    },
+    {
+      "date": "2025-10-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 0.0001804459490131194
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "LITE",
+      "side": "SELL",
+      "dollars": 145.59553199965052
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 45.599108966929975
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 77.0298115788508
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 2.986732807306936
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 38.525308560028094
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 12.901883484478873
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 34.05491959408124
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 20.29659757004407
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 53.72188494020051
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 7.8582893339931985
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 2.74735729569484
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 49.96860538919541
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 0.0002498430269497476
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 1.2492051837398321e-09
+    },
+    {
+      "date": "2025-11-30",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 7.105427357601002e-15
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "FCX",
+      "side": "SELL",
+      "dollars": 32.08409980680784
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "MU",
+      "side": "SELL",
+      "dollars": 107.4798981405371
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 7.023396171837874
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 21.261537479792878
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 48.98503418113938
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 53.00533985386326
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 7.83722942853484
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 19.149139159790536
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 31.849479635412507
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 15.242224308121905
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 2.8898935650012163
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 1.6447392978951427
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 11.448446665876418
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 21.032667947859068
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 76.56768740626
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 18.401968147853644
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 9.200984074908547e-05
+    },
+    {
+      "date": "2025-12-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 4.6004089426787687e-10
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "BE",
+      "side": "SELL",
+      "dollars": 132.64220656108023
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "MU",
+      "side": "SELL",
+      "dollars": 176.15770955299183
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 16.963199680606692
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 49.2845338960517
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 56.85287460273321
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 151.19453902521008
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 0.6300778097460125
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 45.64146783783585
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 3.0073005204633745
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 7.298740920902475
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 72.69023779988697
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 30.949425524587184
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 32.960331645211994
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 34.85568523141427
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 0.00017427842615802547
+    },
+    {
+      "date": "2026-01-31",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 8.713882948541141e-10
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "FCX",
+      "side": "SELL",
+      "dollars": 30.496319912995858
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "VRT",
+      "side": "SELL",
+      "dollars": 79.04824787697711
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "GEV",
+      "side": "SELL",
+      "dollars": 29.946445908999777
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "LITE",
+      "side": "SELL",
+      "dollars": 176.08984613560725
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 35.744218218190326
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 45.41963243345492
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 7.307213969135034
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 11.172280714263053
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 47.47312545638965
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 81.27043688117112
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 22.71915468504531
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 24.775736103391807
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 52.669347920667064
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 22.15181649734184
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 48.419761487397864
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 45.7263247997237
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 65.9386803589339
+    },
+    {
+      "date": "2026-02-28",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 0.000329693401795339
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "MRVL",
+      "side": "SELL",
+      "dollars": 35.350121857975154
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "NBIS",
+      "side": "SELL",
+      "dollars": 33.651981479931266
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "NET",
+      "side": "SELL",
+      "dollars": 49.024729959669884
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 1.2082347719521067
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 16.574999169962638
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 47.08326661879673
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 47.44663362664738
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 34.2360026106785
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 1.3550199812999324
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 35.99381549538029
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 115.88583509881335
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 6.871677495049553
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 5.536827590452106
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 0.6315298692088618
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 4.802491395579409
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 2.4012456975697205e-05
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 1.2005330063402653e-10
+    },
+    {
+      "date": "2026-03-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 1.4210854715202004e-14
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "BE",
+      "side": "SELL",
+      "dollars": 212.5189730409142
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "MU",
+      "side": "SELL",
+      "dollars": 170.73031682919577
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "MRVL",
+      "side": "SELL",
+      "dollars": 104.54389833054256
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 87.33041110508913
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 135.23050458843488
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 54.37344766881938
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 69.80388328018847
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 4.426470910779983
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 11.07384256302862
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 38.42188049926881
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 156.81336188278863
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 7.247550928077658
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 67.68033895579524
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 38.04551206905708
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 0.0001902275603669068
+    },
+    {
+      "date": "2026-04-30",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 9.511325060884701e-10
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "QCOM",
+      "side": "SELL",
+      "dollars": 100.7643329568267
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "MU",
+      "side": "SELL",
+      "dollars": 540.4038994044232
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "ORCL",
+      "side": "SELL",
+      "dollars": 65.96555219834721
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "NBIS",
+      "side": "SELL",
+      "dollars": 185.06773413163916
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 139.91115403264598
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 126.93422459126214
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 52.198444711427385
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 96.28837689068723
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 105.53417959574392
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 41.21801820638268
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 60.268193326269454
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 72.86261365370143
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 18.09107358189749
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 53.920874536174665
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 61.8001226750211
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 34.620267766236765
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 80.97022507766769
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 68.70915974685994
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 34.903887733145154
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 27.420826988410354
+    },
+    {
+      "date": "2026-05-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 0.00013710413495005014
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "TSM",
+      "side": "SELL",
+      "dollars": 27.624772887873377
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "GEV",
+      "side": "SELL",
+      "dollars": 80.1329316518698
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "MU",
+      "side": "SELL",
+      "dollars": 173.54715937809908
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "MRVL",
+      "side": "SELL",
+      "dollars": 194.2551787303829
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "NBIS",
+      "side": "SELL",
+      "dollars": 72.99567375461612
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 1.4389835984604815
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 36.25865707272351
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 32.53623658635297
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 18.27838409485304
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 244.59703544867602
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 136.32568512513626
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 38.24299159798494
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 152.84273894041968
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 13.298679920886372
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 0.8160330352449705
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 0.45011951058086197
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 42.50581785424197
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "NVDA",
+      "side": "BUY",
+      "dollars": 30.220605308008587
+    },
+    {
+      "date": "2026-06-30",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 0.00015110302656751173
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "TPYP",
+      "side": "SELL",
+      "dollars": 89.19151454596624
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "GLD",
+      "side": "SELL",
+      "dollars": 28.24549509966215
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "ADBE",
+      "side": "SELL",
+      "dollars": 61.29644735766638
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "LEU",
+      "side": "SELL",
+      "dollars": 53.821350176876365
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "NET",
+      "side": "SELL",
+      "dollars": 85.95851067382966
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "PLTR",
+      "side": "SELL",
+      "dollars": 133.0155217418137
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 27.446480000430483
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 86.54972688072638
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 75.30236582180555
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 190.40671294864273
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 58.74707248086008
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "QCOM",
+      "side": "BUY",
+      "dollars": 66.72497731312973
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 13.50729059698071
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 8.522235638469652
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 27.871320626168597
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 31.63921665569586
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 9.650865165412483
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 63.501277777732355
+    },
+    {
+      "date": "2026-07-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 0.0003175063889102603
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "FCX",
+      "side": "SELL",
+      "dollars": 58.43689461336345
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "LITE",
+      "side": "SELL",
+      "dollars": 44.57627101513174
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "PLTR",
+      "side": "SELL",
+      "dollars": 311.713894364266
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 90.08043678722765
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 39.34892636617826
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 15.134160226617041
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 87.07111140874679
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 65.42573021183966
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 25.05080269167314
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 53.627819918542116
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 2.2481065049547055
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 29.464852561385783
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 37.649707836025186
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "TSM",
+      "side": "BUY",
+      "dollars": 23.2221868981581
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "SNPS",
+      "side": "BUY",
+      "dollars": 4.354975549624243
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 21.431686613343345
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 61.166766512201946
+    },
+    {
+      "date": "2026-08-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 45.13566671967949
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "BE",
+      "side": "SELL",
+      "dollars": 120.42381889151198
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "MRVL",
+      "side": "SELL",
+      "dollars": 82.06538731210895
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "TPYP",
+      "side": "BUY",
+      "dollars": 90.69366404921607
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "SGOV",
+      "side": "BUY",
+      "dollars": 36.54705879260496
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "GLD",
+      "side": "BUY",
+      "dollars": 35.98526596322051
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 94.5414097844419
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 49.62183000351513
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "ORCL",
+      "side": "BUY",
+      "dollars": 51.05061330276203
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "ADBE",
+      "side": "BUY",
+      "dollars": 39.06938129300066
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 0.000195346906465943
+    },
+    {
+      "date": "2026-09-30",
+      "ticker": "PLTR",
+      "side": "BUY",
+      "dollars": 9.767404662852641e-10
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "TPYP",
+      "side": "SELL",
+      "dollars": 148.61032175381956
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "ADBE",
+      "side": "SELL",
+      "dollars": 21.460518618440375
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "SNPS",
+      "side": "SELL",
+      "dollars": 22.499793793652685
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "NBIS",
+      "side": "BUY",
+      "dollars": 85.32542954158515
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "LEU",
+      "side": "BUY",
+      "dollars": 74.09697414834613
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "GEV",
+      "side": "BUY",
+      "dollars": 0.6989734487011106
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "BE",
+      "side": "BUY",
+      "dollars": 77.0179837957146
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "MU",
+      "side": "BUY",
+      "dollars": 25.81435836489527
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "FCX",
+      "side": "BUY",
+      "dollars": 8.626769537491214
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "FN",
+      "side": "BUY",
+      "dollars": 34.64211979795377
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "VRT",
+      "side": "BUY",
+      "dollars": 23.615642241305125
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "MRVL",
+      "side": "BUY",
+      "dollars": 72.05205032197799
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "LITE",
+      "side": "BUY",
+      "dollars": 0.0003602602516252773
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "NET",
+      "side": "BUY",
+      "dollars": 1.80129688942543e-09
+    },
+    {
+      "date": "2026-10-31",
+      "ticker": "MP",
+      "side": "BUY",
+      "dollars": 1.4210854715202004e-14
+    }
+  ],
+  "trade_count": 457,
+  "logged_trade_count": 435,
+  "initialization_buy_count": 22,
+  "trade_count_note": "Includes original target initialization; preserved core trade CSV begins after initialization.",
+  "contributions_total": 5300.0,
+  "interpretation": "PRESERVED_ENGINE_REFERENCE",
+  "scenario_id": "OLD_RETAINED_FINANCIAL_INPUTS",
+  "config": {
+    "requested_start": "2024-01-01",
+    "as_of": "2026-11-30T18:00:00Z",
+    "initial": 500.0,
+    "monthly": 200.0,
+    "fee": 0.0005,
+    "drift": 0.1,
+    "cash_target": 0.01,
+    "broker_minimum": 0.0,
+    "quantity_step": 0.0,
+    "prominence": 0.01,
+    "source_aging": "RETAIN_FRESH_UNTIL_SPENT",
+    "reserve_authorizations": {},
+    "test_type": "COMMON_WINDOW_ARCHITECTURE",
+    "bias_classification": "RETROSPECTIVE_SELECTION_SURVIVORSHIP",
+    "price_convention": "Provider forward-adjusted daily closes; distributions not separately credited.",
+    "execution_convention": "Monthly adjusted close; new chart signal from preceding completed session; no authenticated bid/ask claim.",
+    "chart_strength_model": "50 for any qualifying route; optional trend/cross bonuses assessed separately.",
+    "nonchart_model": "All seats assumed financially/strategically eligible, acceptable valuation (50), flat/mixed revisions (50), equal risk; old matched arm uses no reported earnings data.",
+    "missing_evidence_policy": "Strict mode withholds all unsupported decisions; neutral assumptions are allowed only in explicitly modeled research.",
+    "observation_dates": {
+      "2024-10-31": "2024-10-31",
+      "2024-11-30": "2024-11-29",
+      "2024-12-31": "2024-12-31",
+      "2025-01-31": "2025-01-31",
+      "2025-02-28": "2025-02-28",
+      "2025-03-31": "2025-03-31",
+      "2025-04-30": "2025-04-30",
+      "2025-05-31": "2025-05-30",
+      "2025-06-30": "2025-06-30",
+      "2025-07-31": "2025-07-31",
+      "2025-08-31": "2025-08-29",
+      "2025-09-30": "2025-09-30",
+      "2025-10-31": "2025-10-31",
+      "2025-11-30": "2025-11-28",
+      "2025-12-31": "2025-12-31",
+      "2026-01-31": "2026-01-30",
+      "2026-02-28": "2026-02-27",
+      "2026-03-31": "2026-03-31",
+      "2026-04-30": "2026-04-30",
+      "2026-05-31": "2026-05-29",
+      "2026-06-30": "2026-06-30",
+      "2026-07-31": "2026-07-31",
+      "2026-08-31": "2026-08-31",
+      "2026-09-30": "2026-09-30",
+      "2026-10-31": "2026-10-30"
+    },
+    "month_label_start": "2024-10-31",
+    "month_label_end": "2026-10-31",
+    "actual_start": "2024-10-31",
+    "actual_end": "2026-10-30",
+    "engine_policy": "LEGACY_ENGINE_PROXY_50_30_20",
+    "financial_input_mode": "RETAINED_REPORTED_QUARTERS_WITH_UNVERIFIED_PUBLICATION_DATES",
+    "initialization": "Automatic original target allocation",
+    "rounding": "Preserved original continuous fractional arithmetic"
+  },
+  "targets": {
+    "TPYP": 0.07,
+    "SGOV": 0.08,
+    "GLD": 0.03,
+    "ADBE": 0.02,
+    "SNPS": 0.02,
+    "TSM": 0.02,
+    "MP": 0.038587521663778164,
+    "FCX": 0.038587521663778164,
+    "LEU": 0.038587521663778164,
+    "VRT": 0.038587521663778164,
+    "BE": 0.038587521663778164,
+    "GEV": 0.038587521663778164,
+    "NVDA": 0.057881282495667256,
+    "QCOM": 0.057881282495667256,
+    "MU": 0.09488734835355288,
+    "LITE": 0.038587521663778164,
+    "MRVL": 0.038587521663778164,
+    "ORCL": 0.038587521663778164,
+    "NBIS": 0.038587521663778164,
+    "NET": 0.038587521663778164,
+    "PLTR": 0.09488734835355288,
+    "FN": 0.02
+  },
+  "inputs": [
+    {
+      "path": "macro-backtest/refill_dual/data/README.md",
+      "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2",
+      "size_bytes": 4447,
+      "role": "provenance"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/daily.csv.gz",
+      "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd",
+      "size_bytes": 612423,
+      "role": "daily_prices"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/earnings.csv",
+      "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54",
+      "size_bytes": 5126,
+      "role": "reported_earnings_reference"
+    },
+    {
+      "path": "macro-backtest/refill_dual/data/provenance.json",
+      "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec",
+      "size_bytes": 13078,
+      "role": "provenance"
+    },
+    {
+      "path": "macro-backtest/refill_dual/current22.json",
+      "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853",
+      "size_bytes": 664,
+      "role": "targets"
+    }
+  ],
+  "code_identity": {
+    "commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+    "files": [
+      {
+        "path": "macro-backtest/backtest.py",
+        "sha256": "68723a2eac96928acf1f0e29d4b6efcb8f7365627b4fe8f4e21325085464cf35"
+      },
+      {
+        "path": "macro-backtest/performance_metrics.py",
+        "sha256": "a715adc460b1393206d40b4fcaa2e2cf38fa652f0ff48366354c5439826940f3"
+      },
+      {
+        "path": "macro-backtest/refill_dual/__init__.py",
+        "sha256": "1d64770b69dfdba06bc0ce3da8209998d5cc20a5d8c328423b52010ade932517"
+      },
+      {
+        "path": "macro-backtest/refill_dual/charts.py",
+        "sha256": "065545d01643730dada79a8d96b35e6e373152357b3d6df134ed248dd663dfd9"
+      },
+      {
+        "path": "macro-backtest/refill_dual/engine.py",
+        "sha256": "941878d2203d689c5277089a587bd98e34697a6c4aa19496ed499fe53f86df7e"
+      },
+      {
+        "path": "macro-backtest/refill_dual/policy.py",
+        "sha256": "43a8079a16ec0874e74cfa1641ac027bfd2d028b160e5c4fa25ca602f163121d"
+      },
+      {
+        "path": "macro-backtest/refill_dual/runner.py",
+        "sha256": "c78fa276dbf5d535517bf859ac98ce7593a57211e730de38e22d9cde1c988181"
+      }
+    ]
+  },
+  "execution_status": "EXECUTED",
+  "acceptance_status": "MODELED_MECHANICS",
+  "faithful_policy_acceptance": false,
+  "executed_at_utc": "2026-11-30T19:01:51.890682+00:00"
+}

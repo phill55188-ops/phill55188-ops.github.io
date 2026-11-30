@@ -1,0 +1,1465 @@
+{
+  "argv": [
+    "--data-dir",
+    "macro-backtest/refill_dual/data",
+    "--output",
+    "macro-backtest/results-refill-dual",
+    "--as-of",
+    "2026-11-30T18:00:00Z"
+  ],
+  "bundle_path": "macro-backtest/results-provenance/46490650952-1/defense",
+  "calls": [
+    {
+      "actual_end": "2026-10-30",
+      "actual_start": "2024-10-31",
+      "config": {
+        "path": "0001-config.json",
+        "sha256": "3967133776ae0994903ad831e1cb88c4aae0f2d0fff3e2e0747892fff2fd5eac"
+      },
+      "data": [
+        {
+          "path": "refill-input-set.json",
+          "sha256": "8302bdb8a61377fc220220b994c584bcf20c13ea131573772842f74a75d78b9c"
+        }
+      ],
+      "data_coverage": [
+        {
+          "months": [
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-11-29",
+              "last_observation": "2024-11-29",
+              "month_end": "2024-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-12-31",
+              "last_observation": "2024-12-31",
+              "month_end": "2024-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-01-31",
+              "last_observation": "2025-01-31",
+              "month_end": "2025-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-02-28",
+              "last_observation": "2025-02-28",
+              "month_end": "2025-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-03-31",
+              "last_observation": "2025-03-31",
+              "month_end": "2025-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-04-30",
+              "last_observation": "2025-04-30",
+              "month_end": "2025-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-05-30",
+              "last_observation": "2025-05-30",
+              "month_end": "2025-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-06-30",
+              "last_observation": "2025-06-30",
+              "month_end": "2025-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-07-31",
+              "last_observation": "2025-07-31",
+              "month_end": "2025-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-08-29",
+              "last_observation": "2025-08-29",
+              "month_end": "2025-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-09-30",
+              "last_observation": "2025-09-30",
+              "month_end": "2025-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-10-31",
+              "last_observation": "2025-10-31",
+              "month_end": "2025-10-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-11-28",
+              "last_observation": "2025-11-28",
+              "month_end": "2025-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-12-31",
+              "last_observation": "2025-12-31",
+              "month_end": "2025-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-01-30",
+              "last_observation": "2026-01-30",
+              "month_end": "2026-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-02-27",
+              "last_observation": "2026-02-27",
+              "month_end": "2026-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-03-31",
+              "last_observation": "2026-03-31",
+              "month_end": "2026-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-04-30",
+              "last_observation": "2026-04-30",
+              "month_end": "2026-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-05-29",
+              "last_observation": "2026-05-29",
+              "month_end": "2026-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-06-30",
+              "last_observation": "2026-06-30",
+              "month_end": "2026-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-07-31",
+              "last_observation": "2026-07-31",
+              "month_end": "2026-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-08-31",
+              "last_observation": "2026-08-31",
+              "month_end": "2026-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-09-30",
+              "last_observation": "2026-09-30",
+              "month_end": "2026-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-10-30",
+              "last_observation": "2026-10-30",
+              "month_end": "2026-10-31"
+            }
+          ],
+          "path": "refill-input-set.json",
+          "retrieved_at": "2026-11-30T18:01:00Z"
+        }
+      ],
+      "requested_start": "2024-01-01",
+      "return_month_ends": [
+        "2024-11-30",
+        "2024-12-31",
+        "2025-01-31",
+        "2025-02-28",
+        "2025-03-31",
+        "2025-04-30",
+        "2025-05-31",
+        "2025-06-30",
+        "2025-07-31",
+        "2025-08-31",
+        "2025-09-30",
+        "2025-10-31",
+        "2025-11-30",
+        "2025-12-31",
+        "2026-01-31",
+        "2026-02-28",
+        "2026-03-31",
+        "2026-04-30",
+        "2026-05-31",
+        "2026-06-30",
+        "2026-07-31",
+        "2026-08-31",
+        "2026-09-30",
+        "2026-10-31"
+      ],
+      "scenario_id": "OLD_RETAINED_FINANCIAL_INPUTS",
+      "test_type": "COMMON_WINDOW_ARCHITECTURE"
+    },
+    {
+      "actual_end": "2026-10-30",
+      "actual_start": "2024-10-31",
+      "config": {
+        "path": "0002-config.json",
+        "sha256": "3d395155cd4baf5b0e6fa11755ab3b7eabd9d87b7c48d69183379e0f3b362f30"
+      },
+      "data": [
+        {
+          "path": "refill-input-set.json",
+          "sha256": "8302bdb8a61377fc220220b994c584bcf20c13ea131573772842f74a75d78b9c"
+        }
+      ],
+      "data_coverage": [
+        {
+          "months": [
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-11-29",
+              "last_observation": "2024-11-29",
+              "month_end": "2024-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-12-31",
+              "last_observation": "2024-12-31",
+              "month_end": "2024-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-01-31",
+              "last_observation": "2025-01-31",
+              "month_end": "2025-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-02-28",
+              "last_observation": "2025-02-28",
+              "month_end": "2025-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-03-31",
+              "last_observation": "2025-03-31",
+              "month_end": "2025-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-04-30",
+              "last_observation": "2025-04-30",
+              "month_end": "2025-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-05-30",
+              "last_observation": "2025-05-30",
+              "month_end": "2025-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-06-30",
+              "last_observation": "2025-06-30",
+              "month_end": "2025-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-07-31",
+              "last_observation": "2025-07-31",
+              "month_end": "2025-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-08-29",
+              "last_observation": "2025-08-29",
+              "month_end": "2025-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-09-30",
+              "last_observation": "2025-09-30",
+              "month_end": "2025-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-10-31",
+              "last_observation": "2025-10-31",
+              "month_end": "2025-10-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-11-28",
+              "last_observation": "2025-11-28",
+              "month_end": "2025-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-12-31",
+              "last_observation": "2025-12-31",
+              "month_end": "2025-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-01-30",
+              "last_observation": "2026-01-30",
+              "month_end": "2026-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-02-27",
+              "last_observation": "2026-02-27",
+              "month_end": "2026-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-03-31",
+              "last_observation": "2026-03-31",
+              "month_end": "2026-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-04-30",
+              "last_observation": "2026-04-30",
+              "month_end": "2026-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-05-29",
+              "last_observation": "2026-05-29",
+              "month_end": "2026-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-06-30",
+              "last_observation": "2026-06-30",
+              "month_end": "2026-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-07-31",
+              "last_observation": "2026-07-31",
+              "month_end": "2026-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-08-31",
+              "last_observation": "2026-08-31",
+              "month_end": "2026-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-09-30",
+              "last_observation": "2026-09-30",
+              "month_end": "2026-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-10-30",
+              "last_observation": "2026-10-30",
+              "month_end": "2026-10-31"
+            }
+          ],
+          "path": "refill-input-set.json",
+          "retrieved_at": "2026-11-30T18:01:00Z"
+        }
+      ],
+      "requested_start": "2024-01-01",
+      "return_month_ends": [
+        "2024-11-30",
+        "2024-12-31",
+        "2025-01-31",
+        "2025-02-28",
+        "2025-03-31",
+        "2025-04-30",
+        "2025-05-31",
+        "2025-06-30",
+        "2025-07-31",
+        "2025-08-31",
+        "2025-09-30",
+        "2025-10-31",
+        "2025-11-30",
+        "2025-12-31",
+        "2026-01-31",
+        "2026-02-28",
+        "2026-03-31",
+        "2026-04-30",
+        "2026-05-31",
+        "2026-06-30",
+        "2026-07-31",
+        "2026-08-31",
+        "2026-09-30",
+        "2026-10-31"
+      ],
+      "scenario_id": "OLD_NEUTRAL_NONCHART",
+      "test_type": "COMMON_WINDOW_ARCHITECTURE"
+    },
+    {
+      "actual_end": "2026-10-30",
+      "actual_start": "2024-10-31",
+      "config": {
+        "path": "0003-config.json",
+        "sha256": "aadd50b7c50a99bb13e1e1b5cfefea5f00c1001d9d1096a0a47a24b703c86690"
+      },
+      "data": [
+        {
+          "path": "refill-input-set.json",
+          "sha256": "8302bdb8a61377fc220220b994c584bcf20c13ea131573772842f74a75d78b9c"
+        }
+      ],
+      "data_coverage": [
+        {
+          "months": [
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-11-29",
+              "last_observation": "2024-11-29",
+              "month_end": "2024-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-12-31",
+              "last_observation": "2024-12-31",
+              "month_end": "2024-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-01-31",
+              "last_observation": "2025-01-31",
+              "month_end": "2025-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-02-28",
+              "last_observation": "2025-02-28",
+              "month_end": "2025-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-03-31",
+              "last_observation": "2025-03-31",
+              "month_end": "2025-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-04-30",
+              "last_observation": "2025-04-30",
+              "month_end": "2025-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-05-30",
+              "last_observation": "2025-05-30",
+              "month_end": "2025-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-06-30",
+              "last_observation": "2025-06-30",
+              "month_end": "2025-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-07-31",
+              "last_observation": "2025-07-31",
+              "month_end": "2025-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-08-29",
+              "last_observation": "2025-08-29",
+              "month_end": "2025-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-09-30",
+              "last_observation": "2025-09-30",
+              "month_end": "2025-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-10-31",
+              "last_observation": "2025-10-31",
+              "month_end": "2025-10-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-11-28",
+              "last_observation": "2025-11-28",
+              "month_end": "2025-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-12-31",
+              "last_observation": "2025-12-31",
+              "month_end": "2025-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-01-30",
+              "last_observation": "2026-01-30",
+              "month_end": "2026-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-02-27",
+              "last_observation": "2026-02-27",
+              "month_end": "2026-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-03-31",
+              "last_observation": "2026-03-31",
+              "month_end": "2026-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-04-30",
+              "last_observation": "2026-04-30",
+              "month_end": "2026-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-05-29",
+              "last_observation": "2026-05-29",
+              "month_end": "2026-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-06-30",
+              "last_observation": "2026-06-30",
+              "month_end": "2026-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-07-31",
+              "last_observation": "2026-07-31",
+              "month_end": "2026-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-08-31",
+              "last_observation": "2026-08-31",
+              "month_end": "2026-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-09-30",
+              "last_observation": "2026-09-30",
+              "month_end": "2026-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-10-30",
+              "last_observation": "2026-10-30",
+              "month_end": "2026-10-31"
+            }
+          ],
+          "path": "refill-input-set.json",
+          "retrieved_at": "2026-11-30T18:01:00Z"
+        }
+      ],
+      "requested_start": "2024-01-01",
+      "return_month_ends": [
+        "2024-11-30",
+        "2024-12-31",
+        "2025-01-31",
+        "2025-02-28",
+        "2025-03-31",
+        "2025-04-30",
+        "2025-05-31",
+        "2025-06-30",
+        "2025-07-31",
+        "2025-08-31",
+        "2025-09-30",
+        "2025-10-31",
+        "2025-11-30",
+        "2025-12-31",
+        "2026-01-31",
+        "2026-02-28",
+        "2026-03-31",
+        "2026-04-30",
+        "2026-05-31",
+        "2026-06-30",
+        "2026-07-31",
+        "2026-08-31",
+        "2026-09-30",
+        "2026-10-31"
+      ],
+      "scenario_id": "NEW_V171_NEUTRAL_NONCHART",
+      "test_type": "COMMON_WINDOW_ARCHITECTURE"
+    },
+    {
+      "actual_end": "2026-10-30",
+      "actual_start": "2024-10-31",
+      "config": {
+        "path": "0004-config.json",
+        "sha256": "9f61218bd68eea6dfca507801c34e67e25bbb82433c5c6adf7948e034aba630e"
+      },
+      "data": [
+        {
+          "path": "refill-input-set.json",
+          "sha256": "8302bdb8a61377fc220220b994c584bcf20c13ea131573772842f74a75d78b9c"
+        }
+      ],
+      "data_coverage": [
+        {
+          "months": [
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-11-29",
+              "last_observation": "2024-11-29",
+              "month_end": "2024-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-12-31",
+              "last_observation": "2024-12-31",
+              "month_end": "2024-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-01-31",
+              "last_observation": "2025-01-31",
+              "month_end": "2025-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-02-28",
+              "last_observation": "2025-02-28",
+              "month_end": "2025-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-03-31",
+              "last_observation": "2025-03-31",
+              "month_end": "2025-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-04-30",
+              "last_observation": "2025-04-30",
+              "month_end": "2025-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-05-30",
+              "last_observation": "2025-05-30",
+              "month_end": "2025-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-06-30",
+              "last_observation": "2025-06-30",
+              "month_end": "2025-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-07-31",
+              "last_observation": "2025-07-31",
+              "month_end": "2025-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-08-29",
+              "last_observation": "2025-08-29",
+              "month_end": "2025-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-09-30",
+              "last_observation": "2025-09-30",
+              "month_end": "2025-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-10-31",
+              "last_observation": "2025-10-31",
+              "month_end": "2025-10-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-11-28",
+              "last_observation": "2025-11-28",
+              "month_end": "2025-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-12-31",
+              "last_observation": "2025-12-31",
+              "month_end": "2025-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-01-30",
+              "last_observation": "2026-01-30",
+              "month_end": "2026-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-02-27",
+              "last_observation": "2026-02-27",
+              "month_end": "2026-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-03-31",
+              "last_observation": "2026-03-31",
+              "month_end": "2026-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-04-30",
+              "last_observation": "2026-04-30",
+              "month_end": "2026-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-05-29",
+              "last_observation": "2026-05-29",
+              "month_end": "2026-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-06-30",
+              "last_observation": "2026-06-30",
+              "month_end": "2026-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-07-31",
+              "last_observation": "2026-07-31",
+              "month_end": "2026-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-08-31",
+              "last_observation": "2026-08-31",
+              "month_end": "2026-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-09-30",
+              "last_observation": "2026-09-30",
+              "month_end": "2026-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-10-30",
+              "last_observation": "2026-10-30",
+              "month_end": "2026-10-31"
+            }
+          ],
+          "path": "refill-input-set.json",
+          "retrieved_at": "2026-11-30T18:01:00Z"
+        }
+      ],
+      "requested_start": "2024-01-01",
+      "return_month_ends": [
+        "2024-11-30",
+        "2024-12-31",
+        "2025-01-31",
+        "2025-02-28",
+        "2025-03-31",
+        "2025-04-30",
+        "2025-05-31",
+        "2025-06-30",
+        "2025-07-31",
+        "2025-08-31",
+        "2025-09-30",
+        "2025-10-31",
+        "2025-11-30",
+        "2025-12-31",
+        "2026-01-31",
+        "2026-02-28",
+        "2026-03-31",
+        "2026-04-30",
+        "2026-05-31",
+        "2026-06-30",
+        "2026-07-31",
+        "2026-08-31",
+        "2026-09-30",
+        "2026-10-31"
+      ],
+      "scenario_id": "NEW_V171_STRICT_EVIDENCE",
+      "test_type": "COMMON_WINDOW_ARCHITECTURE"
+    },
+    {
+      "actual_end": "2026-10-30",
+      "actual_start": "2024-10-31",
+      "config": {
+        "path": "0005-config.json",
+        "sha256": "2d2f37a30b29f66288a3cd159134360732b702aae0e955ec462d93f14b2ef3e1"
+      },
+      "data": [
+        {
+          "path": "refill-input-set.json",
+          "sha256": "8302bdb8a61377fc220220b994c584bcf20c13ea131573772842f74a75d78b9c"
+        }
+      ],
+      "data_coverage": [
+        {
+          "months": [
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-11-29",
+              "last_observation": "2024-11-29",
+              "month_end": "2024-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-12-31",
+              "last_observation": "2024-12-31",
+              "month_end": "2024-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-01-31",
+              "last_observation": "2025-01-31",
+              "month_end": "2025-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-02-28",
+              "last_observation": "2025-02-28",
+              "month_end": "2025-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-03-31",
+              "last_observation": "2025-03-31",
+              "month_end": "2025-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-04-30",
+              "last_observation": "2025-04-30",
+              "month_end": "2025-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-05-30",
+              "last_observation": "2025-05-30",
+              "month_end": "2025-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-06-30",
+              "last_observation": "2025-06-30",
+              "month_end": "2025-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-07-31",
+              "last_observation": "2025-07-31",
+              "month_end": "2025-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-08-29",
+              "last_observation": "2025-08-29",
+              "month_end": "2025-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-09-30",
+              "last_observation": "2025-09-30",
+              "month_end": "2025-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-10-31",
+              "last_observation": "2025-10-31",
+              "month_end": "2025-10-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-11-28",
+              "last_observation": "2025-11-28",
+              "month_end": "2025-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-12-31",
+              "last_observation": "2025-12-31",
+              "month_end": "2025-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-01-30",
+              "last_observation": "2026-01-30",
+              "month_end": "2026-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-02-27",
+              "last_observation": "2026-02-27",
+              "month_end": "2026-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-03-31",
+              "last_observation": "2026-03-31",
+              "month_end": "2026-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-04-30",
+              "last_observation": "2026-04-30",
+              "month_end": "2026-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-05-29",
+              "last_observation": "2026-05-29",
+              "month_end": "2026-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-06-30",
+              "last_observation": "2026-06-30",
+              "month_end": "2026-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-07-31",
+              "last_observation": "2026-07-31",
+              "month_end": "2026-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-08-31",
+              "last_observation": "2026-08-31",
+              "month_end": "2026-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-09-30",
+              "last_observation": "2026-09-30",
+              "month_end": "2026-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-10-30",
+              "last_observation": "2026-10-30",
+              "month_end": "2026-10-31"
+            }
+          ],
+          "path": "refill-input-set.json",
+          "retrieved_at": "2026-11-30T18:01:00Z"
+        }
+      ],
+      "requested_start": "2024-01-01",
+      "return_month_ends": [
+        "2024-11-30",
+        "2024-12-31",
+        "2025-01-31",
+        "2025-02-28",
+        "2025-03-31",
+        "2025-04-30",
+        "2025-05-31",
+        "2025-06-30",
+        "2025-07-31",
+        "2025-08-31",
+        "2025-09-30",
+        "2025-10-31",
+        "2025-11-30",
+        "2025-12-31",
+        "2026-01-31",
+        "2026-02-28",
+        "2026-03-31",
+        "2026-04-30",
+        "2026-05-31",
+        "2026-06-30",
+        "2026-07-31",
+        "2026-08-31",
+        "2026-09-30",
+        "2026-10-31"
+      ],
+      "scenario_id": "NEW_V171_PIVOT_005",
+      "test_type": "COMMON_WINDOW_ARCHITECTURE"
+    },
+    {
+      "actual_end": "2026-10-30",
+      "actual_start": "2024-10-31",
+      "config": {
+        "path": "0006-config.json",
+        "sha256": "a983cc57092a92b573011173b35d163a099d5d8553aee54b4528d323ca2eb1aa"
+      },
+      "data": [
+        {
+          "path": "refill-input-set.json",
+          "sha256": "8302bdb8a61377fc220220b994c584bcf20c13ea131573772842f74a75d78b9c"
+        }
+      ],
+      "data_coverage": [
+        {
+          "months": [
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-11-29",
+              "last_observation": "2024-11-29",
+              "month_end": "2024-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2024-12-31",
+              "last_observation": "2024-12-31",
+              "month_end": "2024-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-01-31",
+              "last_observation": "2025-01-31",
+              "month_end": "2025-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-02-28",
+              "last_observation": "2025-02-28",
+              "month_end": "2025-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-03-31",
+              "last_observation": "2025-03-31",
+              "month_end": "2025-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-04-30",
+              "last_observation": "2025-04-30",
+              "month_end": "2025-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-05-30",
+              "last_observation": "2025-05-30",
+              "month_end": "2025-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-06-30",
+              "last_observation": "2025-06-30",
+              "month_end": "2025-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-07-31",
+              "last_observation": "2025-07-31",
+              "month_end": "2025-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-08-29",
+              "last_observation": "2025-08-29",
+              "month_end": "2025-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-09-30",
+              "last_observation": "2025-09-30",
+              "month_end": "2025-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-10-31",
+              "last_observation": "2025-10-31",
+              "month_end": "2025-10-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-11-28",
+              "last_observation": "2025-11-28",
+              "month_end": "2025-11-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2025-12-31",
+              "last_observation": "2025-12-31",
+              "month_end": "2025-12-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-01-30",
+              "last_observation": "2026-01-30",
+              "month_end": "2026-01-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-02-27",
+              "last_observation": "2026-02-27",
+              "month_end": "2026-02-28"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-03-31",
+              "last_observation": "2026-03-31",
+              "month_end": "2026-03-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-04-30",
+              "last_observation": "2026-04-30",
+              "month_end": "2026-04-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-05-29",
+              "last_observation": "2026-05-29",
+              "month_end": "2026-05-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-06-30",
+              "last_observation": "2026-06-30",
+              "month_end": "2026-06-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-07-31",
+              "last_observation": "2026-07-31",
+              "month_end": "2026-07-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-08-31",
+              "last_observation": "2026-08-31",
+              "month_end": "2026-08-31"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-09-30",
+              "last_observation": "2026-09-30",
+              "month_end": "2026-09-30"
+            },
+            {
+              "calendar_source": "exchange_calendars:XNYS; US-equity-session assumption; XNYS",
+              "expected_last_session": "2026-10-30",
+              "last_observation": "2026-10-30",
+              "month_end": "2026-10-31"
+            }
+          ],
+          "path": "refill-input-set.json",
+          "retrieved_at": "2026-11-30T18:01:00Z"
+        }
+      ],
+      "requested_start": "2024-01-01",
+      "return_month_ends": [
+        "2024-11-30",
+        "2024-12-31",
+        "2025-01-31",
+        "2025-02-28",
+        "2025-03-31",
+        "2025-04-30",
+        "2025-05-31",
+        "2025-06-30",
+        "2025-07-31",
+        "2025-08-31",
+        "2025-09-30",
+        "2025-10-31",
+        "2025-11-30",
+        "2025-12-31",
+        "2026-01-31",
+        "2026-02-28",
+        "2026-03-31",
+        "2026-04-30",
+        "2026-05-31",
+        "2026-06-30",
+        "2026-07-31",
+        "2026-08-31",
+        "2026-09-30",
+        "2026-10-31"
+      ],
+      "scenario_id": "NEW_V171_PIVOT_020",
+      "test_type": "COMMON_WINDOW_ARCHITECTURE"
+    }
+  ],
+  "execution": {
+    "branch": "macro-backtest-v08",
+    "code_commit": "638834b4f09dd362fb67b0303a0700bddce50c04",
+    "repository": "phill55188-ops/phill55188-ops.github.io",
+    "workflow_path": ".github/workflows/macro-defense-mix-test.yml",
+    "workflow_run_attempt": 1,
+    "workflow_run_id": 46490650952
+  },
+  "files": [
+    {
+      "captured_at": "2026-11-30T19:01:48.355044+00:00",
+      "kind": "reviewed-public-research-input",
+      "metadata": {
+        "source_path": "macro-backtest/refill_dual/current22.json"
+      },
+      "path": "refill-input-0000.bin",
+      "sha256": "67caa8eef4b7da452a06bb72b2e096d6f2d095a54e01c1a8aa76d4e791aab853"
+    },
+    {
+      "captured_at": "2026-11-30T19:01:48.356187+00:00",
+      "kind": "reviewed-public-research-input",
+      "metadata": {
+        "source_path": "macro-backtest/refill_dual/data/README.md"
+      },
+      "path": "refill-input-0001.bin",
+      "sha256": "4e1edc50058a94b57eb9ea6c0108513a17c07e84932db59bd0484f9285ad14b2"
+    },
+    {
+      "captured_at": "2026-11-30T19:01:48.359220+00:00",
+      "kind": "reviewed-public-research-input",
+      "metadata": {
+        "source_path": "macro-backtest/refill_dual/data/daily.csv.gz"
+      },
+      "path": "refill-input-0002.bin",
+      "sha256": "9b1031d2f00839428727a3eb77800df5cad0006ce6a5c0a4f79dc1c18d08d0dd"
+    },
+    {
+      "captured_at": "2026-11-30T19:01:48.360827+00:00",
+      "kind": "reviewed-public-research-input",
+      "metadata": {
+        "source_path": "macro-backtest/refill_dual/data/earnings.csv"
+      },
+      "path": "refill-input-0003.bin",
+      "sha256": "0f5ce6d9cbc830204fc59faff07312f99ee1aa5038c66a037ae28eb14dd30f54"
+    },
+    {
+      "captured_at": "2026-11-30T19:01:48.362017+00:00",
+      "kind": "reviewed-public-research-input",
+      "metadata": {
+        "source_path": "macro-backtest/refill_dual/data/provenance.json"
+      },
+      "path": "refill-input-0004.bin",
+      "sha256": "a46f38cc1ff53e4c9859e79e548b36fad46c86faea7d0334d76be3f64099bdec"
+    },
+    {
+      "captured_at": "2026-11-30T19:01:48.362213+00:00",
+      "kind": "paired-engine-input-set",
+      "metadata": {},
+      "path": "refill-input-set.json",
+      "sha256": "8302bdb8a61377fc220220b994c584bcf20c13ea131573772842f74a75d78b9c"
+    },
+    {
+      "captured_at": "2026-11-30T19:02:20.358004+00:00",
+      "kind": "config",
+      "metadata": {},
+      "path": "0001-config.json",
+      "sha256": "3967133776ae0994903ad831e1cb88c4aae0f2d0fff3e2e0747892fff2fd5eac"
+    },
+    {
+      "captured_at": "2026-11-30T19:02:20.602993+00:00",
+      "kind": "config",
+      "metadata": {},
+      "path": "0002-config.json",
+      "sha256": "3d395155cd4baf5b0e6fa11755ab3b7eabd9d87b7c48d69183379e0f3b362f30"
+    },
+    {
+      "captured_at": "2026-11-30T19:02:20.706608+00:00",
+      "kind": "config",
+      "metadata": {},
+      "path": "0003-config.json",
+      "sha256": "aadd50b7c50a99bb13e1e1b5cfefea5f00c1001d9d1096a0a47a24b703c86690"
+    },
+    {
+      "captured_at": "2026-11-30T19:02:20.809830+00:00",
+      "kind": "config",
+      "metadata": {},
+      "path": "0004-config.json",
+      "sha256": "9f61218bd68eea6dfca507801c34e67e25bbb82433c5c6adf7948e034aba630e"
+    },
+    {
+      "captured_at": "2026-11-30T19:02:20.913446+00:00",
+      "kind": "config",
+      "metadata": {},
+      "path": "0005-config.json",
+      "sha256": "2d2f37a30b29f66288a3cd159134360732b702aae0e955ec462d93f14b2ef3e1"
+    },
+    {
+      "captured_at": "2026-11-30T19:02:21.016246+00:00",
+      "kind": "config",
+      "metadata": {},
+      "path": "0006-config.json",
+      "sha256": "a983cc57092a92b573011173b35d163a099d5d8553aee54b4528d323ca2eb1aa"
+    }
+  ],
+  "finished_at": "2026-11-30T19:02:21.132265+00:00",
+  "format": "macro-capture-1",
+  "harness": "macro-backtest/refill_dual/runner.py",
+  "limitations": [
+    "Capture manifest is not workflow success or financial acceptance.",
+    "Pickle snapshots are opaque evidence; never load untrusted pickle."
+  ],
+  "outputs": [
+    {
+      "path": "output/NEW_V171_NEUTRAL_NONCHART/config.json",
+      "sha256": "f712e5d752529d466a3d7c7054659f89bb4ff668147e5999ce561e4916c13515",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_NEUTRAL_NONCHART/config.json"
+    },
+    {
+      "path": "output/NEW_V171_NEUTRAL_NONCHART/decisions.csv",
+      "sha256": "26c57378ab7f99a753bcb45afa697260c09482c9b0105ee11e1f7d5f8bc4566f",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_NEUTRAL_NONCHART/decisions.csv"
+    },
+    {
+      "path": "output/NEW_V171_NEUTRAL_NONCHART/ledger.csv",
+      "sha256": "f2ad906391584a2f5587a714b295dc6f5fbe9afacbf55584fae6b0afd37a5152",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_NEUTRAL_NONCHART/ledger.csv"
+    },
+    {
+      "path": "output/NEW_V171_NEUTRAL_NONCHART/result.json",
+      "sha256": "78350c19e829cb8988c3494f895358de80ff45636b71c1d31c4c8aa717b97766",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_NEUTRAL_NONCHART/result.json"
+    },
+    {
+      "path": "output/NEW_V171_NEUTRAL_NONCHART/trades.csv",
+      "sha256": "fcddba6e9fc475efed50aa026bcffa157d56e28cdf2cf4dc205f97f85d26f741",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_NEUTRAL_NONCHART/trades.csv"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_005/config.json",
+      "sha256": "d055d980fa9f3ee40920b96ef8262339f33e386821c81035dceb6442c15e1766",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_005/config.json"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_005/decisions.csv",
+      "sha256": "9ded58f68df01c1373e443f721f75938215189db13c508b3ae5014a425165615",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_005/decisions.csv"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_005/ledger.csv",
+      "sha256": "28a0e5a34d8841dc43cdbd729b9ad79837ba80c51f9a203a765511fcdd337250",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_005/ledger.csv"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_005/result.json",
+      "sha256": "7c57e232a4daea4872c1d9c090587ed95e27808cfb20aa7c39b431b760884a64",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_005/result.json"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_005/trades.csv",
+      "sha256": "a65f5d6571ddc59c68508f198ddc60cb9827928342e18615ed794557c3300ad6",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_005/trades.csv"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_020/config.json",
+      "sha256": "a9fd23740f9e638540bb9e3a4c1f22901c7a7ebcbb0b5c77209def5b6f5d07c1",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_020/config.json"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_020/decisions.csv",
+      "sha256": "bf6eb7f6503cf8807b066fde50462e0725e8901cf5c3abf61d673901c22a98ec",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_020/decisions.csv"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_020/ledger.csv",
+      "sha256": "b956c5b604e3f01f41ed1e56e2221d81ab4c4186e0cd8a63735bc6d23d792805",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_020/ledger.csv"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_020/result.json",
+      "sha256": "f19ec0dcbffa154c89107a0c3f392c75f53bd4a63a442f86909c246c7074c1ee",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_020/result.json"
+    },
+    {
+      "path": "output/NEW_V171_PIVOT_020/trades.csv",
+      "sha256": "2f8382472c978d07e483af648475922bf981851df53ab85256e8eb40bf22024a",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_PIVOT_020/trades.csv"
+    },
+    {
+      "path": "output/NEW_V171_STRICT_EVIDENCE/config.json",
+      "sha256": "ee577c15dbdf7ea389eb43bc59e4d31c01a41f68c00131d66245dcfa20039847",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_STRICT_EVIDENCE/config.json"
+    },
+    {
+      "path": "output/NEW_V171_STRICT_EVIDENCE/decisions.csv",
+      "sha256": "329e406b15f9610157538a66aa2f0466243ca58e4c18931b6447f83f2b4a4465",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_STRICT_EVIDENCE/decisions.csv"
+    },
+    {
+      "path": "output/NEW_V171_STRICT_EVIDENCE/ledger.csv",
+      "sha256": "32b4318b8758b7f9d047de89b6026e5fc22d5c5241aa5c6593bc74f04ae58a60",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_STRICT_EVIDENCE/ledger.csv"
+    },
+    {
+      "path": "output/NEW_V171_STRICT_EVIDENCE/result.json",
+      "sha256": "506bbcd98942d43ff064246754c6971800a96ca833c4ee3c5ac052d45e5b90df",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_STRICT_EVIDENCE/result.json"
+    },
+    {
+      "path": "output/NEW_V171_STRICT_EVIDENCE/trades.csv",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_path": "macro-backtest/results-refill-dual/NEW_V171_STRICT_EVIDENCE/trades.csv"
+    },
+    {
+      "path": "output/OLD_NEUTRAL_NONCHART/config.json",
+      "sha256": "653630703106a7f99f61e6e6d23d5e05161eb14d2bcf950dc854c35d36cba89c",
+      "source_path": "macro-backtest/results-refill-dual/OLD_NEUTRAL_NONCHART/config.json"
+    },
+    {
+      "path": "output/OLD_NEUTRAL_NONCHART/result.json",
+      "sha256": "66790e896c8b69246cc0cb583318112de3175c8e3340b73139f736e160728acd",
+      "source_path": "macro-backtest/results-refill-dual/OLD_NEUTRAL_NONCHART/result.json"
+    },
+    {
+      "path": "output/OLD_NEUTRAL_NONCHART/trades.csv",
+      "sha256": "72abc1b42f9f3481edbad33fac1a5c3d87f2b5d8b83f88cd0174660c30e4e6c6",
+      "source_path": "macro-backtest/results-refill-dual/OLD_NEUTRAL_NONCHART/trades.csv"
+    },
+    {
+      "path": "output/OLD_RETAINED_FINANCIAL_INPUTS/config.json",
+      "sha256": "242d9f6cd6fcb7cc3bddd72421505458929f2a4ec5f98e95893bb2cd41844364",
+      "source_path": "macro-backtest/results-refill-dual/OLD_RETAINED_FINANCIAL_INPUTS/config.json"
+    },
+    {
+      "path": "output/OLD_RETAINED_FINANCIAL_INPUTS/result.json",
+      "sha256": "e515689a05cae0a0e19029bf92300b5da5b82c7c555ae9bd7db4cb052716d850",
+      "source_path": "macro-backtest/results-refill-dual/OLD_RETAINED_FINANCIAL_INPUTS/result.json"
+    },
+    {
+      "path": "output/OLD_RETAINED_FINANCIAL_INPUTS/trades.csv",
+      "sha256": "835c4cbf187d085cb2a580b30ecca785a5d615ed3e34c488239ff11140c08918",
+      "source_path": "macro-backtest/results-refill-dual/OLD_RETAINED_FINANCIAL_INPUTS/trades.csv"
+    },
+    {
+      "path": "output/comparison.json",
+      "sha256": "d506ee4f4a1c4153ec97ad53016105d364a28303e1f875363c3527c5111a4388",
+      "source_path": "macro-backtest/results-refill-dual/comparison.json"
+    },
+    {
+      "path": "output/input_manifest.json",
+      "sha256": "26957f93e37f6b3643028dae94a93bccf714ab0cc5d628c96958620a37ae9cd1",
+      "source_path": "macro-backtest/results-refill-dual/input_manifest.json"
+    },
+    {
+      "path": "output/monthly_prices_used.csv",
+      "sha256": "6a43e0bfbd22a971cc9cc2291e954fc0ad69b73970339ec575e798090fda445a",
+      "source_path": "macro-backtest/results-refill-dual/monthly_prices_used.csv"
+    },
+    {
+      "path": "output/summary.csv",
+      "sha256": "8b73734bdd46ec65d1dc5bedf4ce0e1abb6120d591262c9ea6d1a404dafade33",
+      "source_path": "macro-backtest/results-refill-dual/summary.csv"
+    }
+  ],
+  "refill_research": {
+    "claim": "MODELED_MECHANICS",
+    "faithful_policy_acceptance": false,
+    "information_set": "MODELED_MECHANICS: reviewed retrospective public inputs; strict evidence mode is a missing-evidence diagnostic. Full historical policy acceptance is false.",
+    "input_set": {
+      "path": "refill-input-set.json",
+      "sha256": "8302bdb8a61377fc220220b994c584bcf20c13ea131573772842f74a75d78b9c"
+    }
+  },
+  "runtime_versions": {
+    "exchange-calendars": "4.13.4",
+    "jsonschema": "4.26.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "python": "3.12.16",
+    "yfinance": "1.8.0"
+  },
+  "started_at": "2026-11-30T19:01:48.348679+00:00",
+  "status": "CAPTURED"
+}

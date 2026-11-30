@@ -1,0 +1,109 @@
+name: MACRO Defense Mix Test
+
+on:
+  push:
+    branches: [macro-backtest-v08]
+    paths:
+      - 'macro-backtest/acceptance/acceptance_runtime.py'
+      - 'macro-backtest/performance_metrics.py'
+      - 'macro-backtest/persist_results.py'
+      - 'macro-backtest/requirements.txt'
+      - 'macro-backtest/backtest.py'
+      - 'macro-backtest/defense_mix_test.py'
+      - 'macro-backtest/fractional_diversifier_test.py'
+      - '.github/workflows/macro-defense-mix-test.yml'
+  workflow_dispatch:
+    inputs:
+      research_mode:
+        description: 'Preserved defense test or explicit paired refill research'
+        required: false
+        default: legacy_defense
+        type: choice
+        options: [legacy_defense, refill_dual]
+      as_of:
+        description: 'Paired research cutoff with timezone; only completed months are scored'
+        required: false
+        default: '2026-11-30T18:00:00Z'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: macro-backtest-v08-results-writer
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  defense-mix-test:
+    if: github.actor != 'github-actions[bot]' && github.ref == 'refs/heads/macro-backtest-v08'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      RESEARCH_MODE: ${{ inputs.research_mode || 'legacy_defense' }}
+      RESEARCH_AS_OF: ${{ inputs.as_of || '2026-11-30T18:00:00Z' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r macro-backtest/requirements.txt 'exchange-calendars>=4,<5'
+      - name: Run defensive mix comparison
+        id: capture_generation
+        run: |
+          case "${RESEARCH_MODE:-legacy_defense}" in
+            legacy_defense)
+              python macro-backtest/acceptance/acceptance_runtime.py capture \
+                --root . \
+                --bundle "macro-backtest/results-provenance/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/defense" \
+                --harness macro-backtest/defense_mix_test.py \
+                --output macro-backtest/results-defense-mix
+              ;;
+            refill_dual)
+              python macro-backtest/acceptance/acceptance_runtime.py capture \
+                --root . \
+                --bundle "macro-backtest/results-provenance/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/defense" \
+                --harness macro-backtest/refill_dual/runner.py \
+                --output macro-backtest/results-refill-dual -- \
+                --data-dir macro-backtest/refill_dual/data \
+                --output macro-backtest/results-refill-dual \
+                --as-of "${RESEARCH_AS_OF:-2026-11-30T18:00:00Z}"
+              ;;
+            *) echo 'Unknown research mode; no engine executed' >&2; exit 2 ;;
+          esac
+      - name: Run fractionable diversifier comparison
+        if: inputs.research_mode != 'refill_dual'
+        run: python macro-backtest/fractional_diversifier_test.py
+      - name: Save defensive mix results
+        run: |
+          case "${RESEARCH_MODE:-legacy_defense}" in
+            legacy_defense) output=macro-backtest/results-defense-mix; message='Run defensive mix comparison' ;;
+            refill_dual) output=macro-backtest/results-refill-dual; message='Run paired refill modeled mechanics comparison' ;;
+            *) echo 'Unknown research mode; no results persisted' >&2; exit 2 ;;
+          esac
+          python macro-backtest/persist_results.py "$output" \
+            "macro-backtest/results-provenance/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/defense" "$message"
+      - name: Seal immutable captured evidence (not acceptance)
+        env:
+          CAPTURE_KIND: defense
+        run: |
+          python - <<'PYSEAL'
+          import json, os, pathlib, shutil, subprocess
+          bundle_path=f"macro-backtest/results-provenance/{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}/{os.environ['CAPTURE_KIND']}"
+          result_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          export=pathlib.Path(os.environ['RUNNER_TEMP'])/'macro-capture'
+          export.mkdir()
+          shutil.copytree(bundle_path,export/'bundle')
+          (export/'seal.json').write_text(json.dumps({'result_commit':result_commit,'bundle_path':bundle_path,'kind':os.environ['CAPTURE_KIND']},sort_keys=True)+'\n')
+          PYSEAL
+      - name: Retain captured evidence for independent completed-run gate
+        uses: actions/upload-artifact@v4
+        with:
+          name: macro-capture-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/macro-capture/
+          if-no-files-found: error
+          retention-days: 30
