@@ -1,6 +1,7 @@
 import { WorkerEntrypoint } from 'cloudflare:workers';
 
 const OPENAI_URL = 'https://api.openai.com/v1/responses';
+const OPENAI_MODEL_URL = 'https://api.openai.com/v1/models/gpt-5.6-terra';
 const MODEL = 'gpt-5.6-terra';
 const ALLOWED_ORIGIN = 'https://phill55188-ops.github.io';
 const MAX_BODY_BYTES = 220000;
@@ -355,6 +356,24 @@ async function readPrivateResult(response) {
 }
 
 export class VeraOpenAI extends WorkerEntrypoint {
+  async modelHealth(request) {
+    const denied = status => ({status,model:null});
+    if (!knownKeys(request,['probe']) || request.probe !== 'vera-model-health-v1') return denied(400);
+    if (!this.env.OPENAI_API_KEY) return denied(503);
+    try {
+      const response = await fetch(OPENAI_MODEL_URL,{
+        method:'GET', redirect:'manual', signal:AbortSignal.timeout(10000),
+        headers:{Authorization:'Bearer '+this.env.OPENAI_API_KEY},
+      });
+      if (!response.ok) {
+        await response.body?.cancel();
+        return denied(response.status >= 400 && response.status <= 599 ? response.status : 502);
+      }
+      const value = await response.json();
+      return value?.id === MODEL && value.object === 'model' ? {status:200,model:value.id} : denied(502);
+    } catch { return denied(502); }
+  }
+
   async responses(body) {
     const denied = status => ({status,body:null});
     let payload;
