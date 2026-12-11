@@ -1,3 +1,5 @@
+import { WorkerEntrypoint } from 'cloudflare:workers';
+
 const OPENAI_URL = 'https://api.openai.com/v1/responses';
 const MODEL = 'gpt-5.6-terra';
 const ALLOWED_ORIGIN = 'https://phill55188-ops.github.io';
@@ -277,3 +279,99 @@ export default {
     }, 200, origin);
   }
 };
+
+// Named service binding for the private Console. The default HTTP handler above
+// deliberately has no dispatch route to this entrypoint.
+const reviewModel = /^gpt-5\.6-terra(?:-\d{4}-\d{2}-\d{2})?$/;
+const knownKeys = (value, keys) => Boolean(value && typeof value === 'object' &&
+  !Array.isArray(value) && Object.keys(value).every(key => keys.includes(key)));
+const textWithin = (value, max) => typeof value === 'string' && value.length > 0 && value.length <= max;
+const webSearch = value => knownKeys(value, ['type']) && value.type === 'web_search';
+
+function allowedResponseInput(input) {
+  if (typeof input === 'string') return textWithin(input, 300000);
+  if (!Array.isArray(input) || input.length !== 1) return false;
+  const message = input[0];
+  if (!knownKeys(message, ['role', 'content']) || message.role !== 'user' ||
+      !Array.isArray(message.content) || message.content.length < 1 || message.content.length > 4) return false;
+  return message.content.every(part => {
+    if (part?.type === 'input_text') return knownKeys(part, ['type', 'text']) && textWithin(part.text, 300000);
+    let data;
+    if (part?.type === 'input_image' && knownKeys(part, ['type', 'image_url', 'detail']) && part.detail === 'auto' &&
+        typeof part.image_url === 'string' && /^data:image\/(?:png|jpeg|webp);base64,/.test(part.image_url)) data = part.image_url;
+    if (part?.type === 'input_file' && knownKeys(part, ['type', 'file_data', 'filename']) && textWithin(part.filename,200) &&
+        typeof part.file_data === 'string' && part.file_data.startsWith('data:application/pdf;base64,')) data = part.file_data;
+    if (!data || data.length > 5600000) return false;
+    const encoded = data.slice(data.indexOf(',') + 1);
+    return encoded.length % 4 === 0 && /^[A-Za-z0-9+/]+={0,2}$/.test(encoded) &&
+      encoded.length * 3 / 4 - (encoded.endsWith('==') ? 2 : encoded.endsWith('=') ? 1 : 0) <= MAX_EVIDENCE_BYTES;
+  });
+}
+
+function privateResponseRequest(body) {
+  if (!knownKeys(body, ['model','store','max_output_tokens','instructions','input','text','tools','tool_choice']) ||
+      !textWithin(body.model,64) || !reviewModel.test(body.model) || body.store !== false ||
+      !Number.isSafeInteger(body.max_output_tokens) || body.max_output_tokens < 1 || body.max_output_tokens > 6000 ||
+      (body.instructions !== undefined && !textWithin(body.instructions,220000)) || !allowedResponseInput(body.input)) return null;
+  if (body.text !== undefined && !(knownKeys(body.text,['format']) && knownKeys(body.text.format,['type']) &&
+      body.text.format.type === 'json_object')) return null;
+  if (body.tools !== undefined && !(Array.isArray(body.tools) && body.tools.length === 1 && webSearch(body.tools[0]))) return null;
+  if (body.tool_choice !== undefined && !(body.tools && webSearch(body.tool_choice))) return null;
+  const payload = JSON.stringify(body.tools ? {...body, max_tool_calls:5} : body);
+  return new TextEncoder().encode(payload).byteLength <= MAX_FOLLOWUP_BYTES ? payload : null;
+}
+
+async function readPrivateResult(response) {
+  if (!response.body) return null;
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let raw = '', bytes = 0;
+  try {
+    while (true) {
+      const {done,value} = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > 1024 * 1024) { await reader.cancel(); return null; }
+      raw += decoder.decode(value,{stream:true});
+    }
+  } finally { reader.releaseLock(); }
+  const value = JSON.parse(raw + decoder.decode());
+  if (!textWithin(value?.id,220) || !textWithin(value.model,64) || !reviewModel.test(value.model) ||
+      !['completed','incomplete'].includes(value.status) || !Array.isArray(value.output)) return null;
+  const output = [];
+  for (const item of value.output) {
+    if (item?.type === 'web_search_call') output.push({type:item.type,status:item.status === 'completed' ? 'completed' : 'incomplete'});
+    if (item?.type === 'message' && Array.isArray(item.content)) {
+      const content = item.content.filter(part => part?.type === 'output_text' && typeof part.text === 'string').map(part => ({
+        type:'output_text', text:part.text,
+        annotations:(Array.isArray(part.annotations) ? part.annotations : []).filter(a => a?.type === 'url_citation' && safeUrl(a.url)).map(a => ({
+          type:'url_citation', url:a.url, title:boundedString(a.title,300), start_index:a.start_index, end_index:a.end_index,
+        })),
+      }));
+      output.push({type:'message',role:'assistant',content});
+    }
+  }
+  return {id:value.id,model:value.model,status:value.status,output};
+}
+
+export class VeraOpenAI extends WorkerEntrypoint {
+  async responses(body) {
+    const denied = status => ({status,body:null});
+    let payload;
+    try { payload = privateResponseRequest(body); } catch { return denied(400); }
+    if (!payload) return denied(400);
+    if (!this.env.OPENAI_API_KEY) return denied(503);
+    try {
+      const response = await fetch(OPENAI_URL,{
+        method:'POST', redirect:'manual', signal:AbortSignal.timeout(50000),
+        headers:{'Content-Type':'application/json', Authorization:'Bearer '+this.env.OPENAI_API_KEY}, body:payload,
+      });
+      if (!response.ok) {
+        await response.body?.cancel();
+        return denied(response.status >= 400 && response.status <= 599 ? response.status : 502);
+      }
+      const result = await readPrivateResult(response);
+      return result ? {status:200,body:result} : denied(502);
+    } catch { return denied(502); }
+  }
+}
